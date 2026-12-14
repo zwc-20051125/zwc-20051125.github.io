@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html data-page-node-id="JddO8j81bXXeFUQVFj9IOy" data-sp-mode="scroll" lang="zh-CN">
+<head data-page-node-id="Twatzab80gh3nGebBvZrzD">
+<meta data-page-node-id="oEZvimSxJSM2jKil4z9y9m" charset="UTF-8">
+<meta data-page-node-id="85tsbs8F0hrCK35GctFM82" content="width=device-width, initial-scale=1" name="viewport">
+<title data-page-node-id="Vqk9vXw0nL78IlshUNFL74" data-pnid-children="9tR952BVzXralZ6Bjv6k0j">曾文超 · 城乡规划作品集</title>
+<meta data-page-node-id="k9GgBvIuhK8IAb9jHHjtda" content="曾文超，海口经济学院城乡规划专业本科在读。四套综合设计：校园小建筑、新青年理想社区、绿屿生活居住区、海口骑楼社区焕新。" name="description">
+<style data-page-node-id="7oGDhBolxnfAu8CNo26cdw" data-pnid-children="W4zx2KpSDuFUfMw6pUrdlm">
+/* ============ 设计变量 ============ */
+:root{
+  --bg:#0a0f14;
+  --bg-soft:#0d141c;
+  --bg-card:#111a24;
+  --line:rgba(140,180,210,.14);
+  --line-strong:rgba(140,180,210,.28);
+  --ink:#e4edf5;
+  --ink-dim:#9db0c2;
+  --ink-faint:#6b8096;
+  --ice:#6fd3ff;
+  --ice-deep:#2f9ad1;
+  --amber:#e8b25a;
+  --serif:"Source Han Serif SC","Noto Serif SC","Songti SC","STSong","SimSun",Georgia,serif;
+  --sans:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Source Han Sans SC","Noto Sans SC",system-ui,sans-serif;
+  --mono:ui-monospace,Consolas,"Courier New",monospace;
+  --radius:10px;
+  --maxw:1180px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-weight:400;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+}
+::selection{background:rgba(111,211,255,.28)}
+:focus-visible{outline:2px solid var(--ice);outline-offset:2px;border-radius:2px}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ============ 导航 ============ */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(10,15,20,.72);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav-logo{font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:3px;display:flex;align-items:center;gap:10px;min-height:44px}
+.nav-logo b{color:var(--ice);font-weight:400;font-size:11px;letter-spacing:2px;font-family:var(--mono)}
+.nav-links{display:flex;gap:6px;list-style:none}
+.nav-links a{display:block;padding:8px 14px;font-size:14px;color:var(--ink-dim);border-radius:8px;transition:color .2s,background .2s}
+.nav-links a:hover{color:var(--ice);background:rgba(111,211,255,.08)}
+.nav-links a.on{color:var(--ice)}
+.nav-burger{display:none;background:none;border:1px solid var(--line-strong);color:var(--ink);width:44px;height:44px;border-radius:8px;cursor:pointer;align-items:center;justify-content:center}
+.nav-burger:hover{color:var(--ice);border-color:var(--ice)}
+.nav-burger svg{width:20px;height:20px}
+
+/* ============ Hero ============ */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;isolation:isolate;overflow:hidden;padding-top:64px}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-2;
+  background:
+    radial-gradient(900px 520px at 76% 16%,rgba(47,154,209,.22),transparent 62%),
+    radial-gradient(700px 420px at 8% 88%,rgba(232,178,90,.06),transparent 66%),
+    linear-gradient(180deg,var(--bg) 0%,var(--bg-soft) 55%,var(--bg) 100%);
+}
+.hero-grid{
+  position:absolute;inset:0;z-index:-1;opacity:.55;
+  background-image:
+    linear-gradient(rgba(111,211,255,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(111,211,255,.05) 1px,transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:linear-gradient(180deg,#000 25%,transparent 88%);
+  mask-image:linear-gradient(180deg,#000 25%,transparent 88%);
+}
+.hero-body{width:100%;display:grid;grid-template-columns:1.35fr .65fr;gap:48px;align-items:center;padding-block:64px 84px}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:13px;color:var(--ice);font-family:var(--mono);letter-spacing:1px;
+  border:1px solid rgba(111,211,255,.35);border-radius:999px;padding:7px 16px;
+  margin-bottom:26px;background:rgba(111,211,255,.06);
+}
+.hero-tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ice);flex:none}
+.hero h1{
+  font-family:var(--serif);font-weight:700;
+  font-size:clamp(46px,7.4vw,88px);line-height:1.1;letter-spacing:.06em;color:#f2f7fb;
+}
+.hero h1 .thin{display:block;font-weight:400;color:var(--ink-dim);font-size:.36em;letter-spacing:.14em;margin-top:.34em}
+.hero-sub{margin-top:22px;font-size:clamp(15px,1.6vw,18px);color:var(--ink-dim);font-weight:300;letter-spacing:.02em;max-width:34em}
+.hero-sub b{color:var(--ice);font-weight:500}
+.hero-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{font-size:13px;color:var(--ink-dim);border:1px solid var(--line-strong);padding:6px 14px;border-radius:999px;background:rgba(13,20,28,.6)}
+.chip i{font-style:normal;color:var(--ice);margin-right:6px}
+.hero-cta{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-size:15px;
+  padding:13px 28px;border-radius:10px;border:1px solid transparent;
+  transition:transform .18s var(--ease),box-shadow .18s,background .18s,color .18s,border-color .18s;
+}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--ice);color:#06222f;font-weight:700}
+.btn-primary:hover{box-shadow:0 8px 30px rgba(111,211,255,.35);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--line-strong);color:var(--ink);background:none}
+.btn-ghost:hover{border-color:var(--ice);color:var(--ice)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:34px;margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+.hs b{display:block;font-family:var(--mono);font-size:26px;font-weight:400;color:var(--ink);letter-spacing:.02em}
+.hs span{font-size:12px;color:var(--ink-faint);letter-spacing:.08em}
+
+.hero-portrait{position:relative;justify-self:center;width:min(100%,360px)}
+.hero-portrait img{width:100%;height:auto;filter:contrast(1.04) saturate(.95)}
+.hero-portrait::before{
+  content:"";position:absolute;inset:-14% -22% -4%;z-index:-1;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(47,154,209,.38),rgba(47,154,209,.10) 62%,transparent 78%);
+}
+.hero-portrait::after{
+  content:"";position:absolute;left:-2px;right:-2px;bottom:0;height:32%;
+  background:linear-gradient(180deg,rgba(10,15,20,0) 0%,rgba(10,15,20,.55) 45%,var(--bg) 88%,var(--bg) 100%);
+}
+.hero-scroll{
+  position:absolute;bottom:22px;left:50%;transform:translateX(-50%);
+  color:var(--ink-faint);font-size:11px;font-family:var(--mono);letter-spacing:.24em;
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+}
+.hero-scroll span{width:1px;height:38px;background:linear-gradient(180deg,var(--ice),transparent)}
+
+/* ============ 区块 ============ */
+.section{padding:104px 0;border-top:1px solid var(--line);scroll-margin-top:64px}
+.sec-head{max-width:760px;margin-bottom:52px}
+.sec-kicker{
+  font-family:var(--mono);font-size:12px;color:var(--ice);letter-spacing:.26em;
+  display:flex;align-items:center;gap:14px;margin-bottom:16px;
+}
+.sec-kicker::before{content:"";width:34px;height:1px;background:var(--ice-deep);flex:none}
+.sec-head h2{font-family:var(--serif);font-weight:700;font-size:clamp(26px,3.6vw,40px);letter-spacing:.05em;line-height:1.28}
+.sec-head p{margin-top:16px;color:var(--ink-dim);font-size:15px;max-width:44em}
+
+/* 滚动显现 */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .hero-scroll{display:none}
+}
+
+/* ============ 关于 ============ */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+.prose p{color:var(--ink-dim);font-size:15.5px;line-height:1.95;margin-bottom:20px}
+.prose p:last-child{margin-bottom:0}
+.prose strong{color:var(--ink);font-weight:600}
+.prose .hl{color:var(--ice);font-weight:500}
+
+.method{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.mstep{border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px;background:var(--bg-card);transition:border-color .25s,transform .25s var(--ease)}
+.mstep:hover{border-color:var(--line-strong);transform:translateY(-3px)}
+.mstep em{font-family:var(--mono);font-style:normal;font-size:11px;color:var(--ice);letter-spacing:.16em;display:block;margin-bottom:10px}
+.mstep b{display:block;font-size:15px;font-weight:600;margin-bottom:6px}
+.mstep span{font-size:12.5px;color:var(--ink-faint);line-height:1.7}
+
+.side-card{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-card);padding:28px 26px}
+.side-card h4{font-size:13px;font-family:var(--mono);letter-spacing:.16em;color:var(--ice);font-weight:400;margin-bottom:22px}
+.focus-item{padding:16px 0;border-top:1px solid var(--line)}
+.focus-item:first-of-type{border-top:0;padding-top:0}
+.focus-item b{display:block;font-size:15px;font-weight:600;margin-bottom:5px}
+.focus-item span{font-size:13px;color:var(--ink-faint);line-height:1.7}
+.focus-item b::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--ice-deep);margin-right:9px;vertical-align:middle}
+
+/* ============ 简历 ============ */
+.resume-grid{display:grid;grid-template-columns:.9fr 1.35fr;gap:44px;align-items:start}
+.panel{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-card);padding:28px 26px}
+.panel + .panel{margin-top:22px}
+.panel h3{font-size:13px;font-family:var(--mono);letter-spacing:.16em;color:var(--ice);font-weight:400;margin-bottom:22px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:12px 20px;font-size:14px}
+.kv dt{color:var(--ink-faint);white-space:nowrap}
+.kv dd{color:var(--ink);text-align:right}
+.ph{color:var(--amber);font-style:normal}
+.bar-row{margin-bottom:18px}
+.bar-row:last-child{margin-bottom:0}
+.bar-top{display:flex;justify-content:space-between;align-items:baseline;font-size:13.5px;margin-bottom:8px}
+.bar-top span{color:var(--ink-dim)}
+.bar-top em{font-family:var(--mono);font-style:normal;font-size:11.5px;color:var(--ice)}
+.bar{height:3px;border-radius:99px;background:rgba(140,180,210,.14);overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ice-deep),var(--ice));border-radius:99px;width:0;transition:width 1.1s var(--ease)}
+.bar.in i{width:var(--w)}
+.note{font-size:12px;color:var(--ink-faint);margin-top:16px;line-height:1.7}
+.idx{list-style:none}
+.idx li + li{margin-top:4px}
+.idx a{display:grid;grid-template-columns:auto 1fr;gap:0 14px;padding:12px 12px;border-radius:8px;transition:background .2s}
+.idx a:hover{background:rgba(111,211,255,.07)}
+.idx em{font-family:var(--mono);font-style:normal;font-size:11.5px;color:var(--ice);letter-spacing:.06em;padding-top:3px}
+.idx b{display:block;font-size:14.5px;font-weight:600;letter-spacing:.01em}
+.idx span{display:block;font-size:12px;color:var(--ink-faint);margin-top:3px}
+.tl-item{display:grid;grid-template-columns:88px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.tl-item:first-of-type{border-top:0;padding-top:0}
+.tl-item:last-child{padding-bottom:0}
+.tl-date{font-family:var(--mono);font-size:12.5px;color:var(--ice);letter-spacing:.04em;padding-top:3px}
+.tl-body h4{font-size:16px;font-weight:600;margin-bottom:6px;letter-spacing:.01em}
+.tl-body p{font-size:13.5px;color:var(--ink-dim);line-height:1.8}
+.tl-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.tag{font-size:11.5px;color:var(--ink-faint);border:1px solid var(--line);border-radius:99px;padding:3px 10px}
+
+/* ============ 作品 ============ */
+.work{border-top:1px solid var(--line);padding-top:56px;margin-top:56px}
+.work:first-of-type{border-top:0;padding-top:0;margin-top:0}
+.work-head{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end;margin-bottom:30px}
+.work-kicker{font-family:var(--mono);font-size:12px;color:var(--ice);letter-spacing:.2em;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.work-kicker::before{content:"";width:30px;height:1px;background:var(--ice-deep);flex:none}
+.work h3{font-family:var(--serif);font-weight:700;font-size:clamp(24px,3.2vw,34px);letter-spacing:.04em;line-height:1.3}
+.work h3 small{display:block;font-family:var(--sans);font-size:13.5px;font-weight:400;color:var(--ink-faint);letter-spacing:.02em;margin-top:10px}
+.work-meta{font-family:var(--mono);font-size:12.5px;color:var(--ink-faint);text-align:right;line-height:2;white-space:nowrap}
+.work-meta b{color:var(--amber);font-weight:400}
+.work-desc{color:var(--ink-dim);font-size:15px;line-height:1.95;max-width:60em;margin-bottom:26px}
+.work-desc strong{color:var(--ink);font-weight:600}
+.work-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.work-tags .tag{color:var(--ink-dim);border-color:var(--line-strong)}
+.specs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:30px}
+.spec{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-card);padding:18px 18px}
+.spec em{font-family:var(--mono);font-style:normal;font-size:11px;color:var(--ice);letter-spacing:.14em;display:block;margin-bottom:9px}
+.spec p{font-size:13px;color:var(--ink-dim);line-height:1.8}
+
+/* ============ AI 跨界 ============ */
+.ai-list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+a.ai-item{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);
+  border-radius:var(--radius);background:var(--bg-card);padding:22px 20px 44px;position:relative;
+  transition:border-color .22s var(--ease),background .22s var(--ease),transform .22s var(--ease)}
+a.ai-item:hover{border-color:var(--line-strong);background:#152030;transform:translateY(-2px)}
+a.ai-item:hover .ai-no{color:var(--ice)}
+a.ai-item:hover .ai-go{color:var(--ice);transform:translateX(2px)}
+.ai-no{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;color:var(--ice-deep);
+  transition:color .22s var(--ease)}
+a.ai-item h4{font-size:16px;font-weight:600;margin:11px 0 9px;letter-spacing:.01em}
+a.ai-item p{font-size:12.8px;color:var(--ink-faint);line-height:1.75}
+.ai-go{position:absolute;right:20px;bottom:16px;font-size:15px;color:var(--ink-faint);
+  transition:color .22s var(--ease),transform .22s var(--ease)}
+/* 两图长宽比不同（0.62 / 0.85），居中对齐避免矮的那张下方留空 */
+.ai-posters{align-items:center}
+
+.poster{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--bg-card);cursor:zoom-in;position:relative;display:block;width:100%;padding:0;text-align:left}
+.poster img{width:100%;height:auto;transition:transform .5s var(--ease)}
+.poster:hover img{transform:scale(1.015)}
+.poster-cap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-faint)}
+.poster-cap b{color:var(--ink-dim);font-weight:500}
+.poster-cap i{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--ice);letter-spacing:.1em;flex:none}
+.posters{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.pstack{display:grid;gap:18px;align-content:start}
+
+/* 汇报横条 */
+.deck{margin-top:30px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-soft);overflow:hidden}
+.deck-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.deck-bar h4{font-size:13px;font-weight:500;color:var(--ink-dim);letter-spacing:.02em}
+.deck-bar h4 em{font-style:normal;font-family:var(--mono);font-size:11.5px;color:var(--ice);margin-left:10px}
+.deck-ctrl{display:flex;gap:8px}
+.ibtn{width:36px;height:36px;border-radius:8px;border:1px solid var(--line-strong);background:none;color:var(--ink-dim);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:color .2s,border-color .2s,background .2s}
+.ibtn:hover{color:var(--ice);border-color:var(--ice);background:rgba(111,211,255,.07)}
+.ibtn svg{width:16px;height:16px}
+.flow{display:flex;gap:12px;overflow-x:auto;padding:18px;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:rgba(111,211,255,.25) transparent}
+.flow::-webkit-scrollbar{height:8px}
+.flow::-webkit-scrollbar-thumb{background:rgba(111,211,255,.25);border-radius:99px}
+.flow::-webkit-scrollbar-track{background:rgba(140,180,210,.08)}
+.thumb{flex:none;width:224px;scroll-snap-align:start;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#000;cursor:zoom-in;padding:0;position:relative;transition:border-color .2s,transform .25s var(--ease)}
+.thumb:hover{border-color:var(--line-strong);transform:translateY(-3px)}
+.thumb img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.thumb em{position:absolute;left:8px;bottom:8px;font-family:var(--mono);font-style:normal;font-size:10.5px;color:#cfe3f2;background:rgba(10,15,20,.76);border-radius:4px;padding:2px 7px;letter-spacing:.06em}
+
+/* ============ 联络 / 页脚 ============ */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.ccard{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-card);padding:24px 22px}
+.ccard em{font-family:var(--mono);font-style:normal;font-size:11px;color:var(--ice);letter-spacing:.16em;display:block;margin-bottom:10px}
+.ccard b{font-size:15px;font-weight:500;letter-spacing:.02em}
+.ccard span{display:block;font-size:12.5px;color:var(--ink-faint);margin-top:6px}
+footer{border-top:1px solid var(--line);padding:40px 0 46px;margin-top:24px;padding-bottom:calc(46px + env(safe-area-inset-bottom))}
+.foot-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-faint)}
+.foot-inner b{font-family:var(--serif);color:var(--ink-dim);font-weight:400;letter-spacing:.16em;font-size:14px}
+
+/* ============ 灯箱 ============ */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(6,10,14,.96);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:56px 70px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:calc(100vh - 132px);object-fit:contain;border-radius:6px}
+.lb-cap{position:absolute;left:0;right:0;bottom:18px;text-align:center;font-size:12.5px;color:var(--ink-dim);padding:0 24px}
+.lb-cap em{font-style:normal;font-family:var(--mono);color:var(--ice);margin-right:12px;font-size:11.5px;letter-spacing:.1em}
+.lb-btn{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:1px solid var(--line-strong);background:rgba(10,15,20,.7);color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s,border-color .2s}
+.lb-btn:hover{background:rgba(111,211,255,.2);color:#fff;border-color:var(--ice)}
+.lb-btn svg{width:20px;height:20px}
+.lb-prev{left:16px}.lb-next{right:16px}
+.lb-close{position:absolute;top:16px;right:16px;transform:none;width:42px;height:42px}
+.lb-btn[hidden]{display:none}
+
+/* ============ 响应式 ============ */
+@media (max-width:960px){
+  .hero-body{grid-template-columns:1fr;gap:36px;padding-block:40px 70px}
+  .hero-portrait{width:min(100%,260px);order:-1;justify-self:start}
+  .about-grid,.resume-grid{grid-template-columns:1fr}
+  .method{grid-template-columns:repeat(2,1fr)}
+  .specs{grid-template-columns:1fr}
+  .ai-list{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .work-head{grid-template-columns:1fr;align-items:start}
+  .work-meta{text-align:left;white-space:normal}
+}
+@media (max-width:640px){
+  .container{padding:0 18px}
+  .section{padding:72px 0}
+  .nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:rgba(10,15,20,.97);border-bottom:1px solid var(--line);padding:12px 18px 18px;gap:2px}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 8px;font-size:16px}
+  .nav-burger{display:flex}
+  .posters{grid-template-columns:1fr}
+  .method{grid-template-columns:1fr}
+  .hero-stats{gap:22px 28px}
+  .hero-portrait{width:min(100%,200px)}
+  .thumb{width:180px}
+  .flow{padding:14px}
+  .lb{padding:52px 12px 64px}
+  .lb-prev{left:6px}.lb-next{right:6px}
+  .lb-btn{width:40px;height:40px}
+  .prose p{font-size:15px}
+}
+</style>
+</head>
+<body data-page-node-id="BSU6SYFEBauvpjfkdsFEPp">
+
+<header data-page-node-id="6cwNYf6teUAnJwu3ijSqsV" class="nav">
+  <div data-page-node-id="3PXxiN7ucr4Rfle0KQt2bZ" class="container nav-inner">
+    <a data-page-node-id="rliu3ojDJ29FcAUhKknfzt" class="nav-logo" href="#top"><!--pnid:JyjjM4vaVB5XbKevWBT2iT-->曾文超<b data-page-node-id="Wbs2TXTKB9viJd3ajfgBG8"><!--pnid:L8E9hqUfbzJNBCxQVsAw16-->城乡规划</b></a>
+    <button data-page-node-id="eZnYC2P0pVwZuz8ejpnQq2" aria-expanded="false" aria-label="展开导航" class="nav-burger" id="burger">
+      <svg data-page-node-id="yCWVDq7CRjJiQTMcFL5iUD" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" viewBox="0 0 24 24"><path data-page-node-id="ep9Vgp60VZRW53lpi02wuD" d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <ul data-page-node-id="RX2GoGDHXyfzHbCgdt0L1Y" class="nav-links" id="navlinks">
+      <li data-page-node-id="TojStxq73hApiqxzvorxRj"><a data-page-node-id="nUbFuWC1RSXqICkxwJwlzv" href="#about"><!--pnid:0mKAs9UlUF0kIXK2LPBIDP-->关于</a></li>
+      <li data-page-node-id="3Q7jS43bMJkCMydOKo7es2"><a data-page-node-id="103kO8a01N1mpCbWU8nfPr" href="#resume"><!--pnid:z0U0lquLCoHQc5sxV6VdiO-->简历</a></li>
+      <li data-page-node-id="UkS40GF071tdW8Ho4JXqba"><a data-page-node-id="JM3YuCLKnf1c8e1DdGMx1a" href="#works"><!--pnid:tGQr1pp3b3JeWtj0kXBBsp-->作品</a></li>
+      <li data-page-node-id="ahJpD4uKSleCExYlL4q7Sp"><a data-page-node-id="0owxNubmcvyvve7yUMTMiU" href="#ai"><!--pnid:S4CoGg6R8xEp7z2f51UP7T-->AI 跨界</a></li>
+      <li data-page-node-id="KIGdCcO5wI5A6O0lsKGeSO"><a data-page-node-id="49pMQnrU7g9aVfqOaHIilB" href="#contact"><!--pnid:oZFp9dTZexeCYB1lRvF9s4-->联络</a></li>
+    </ul>
+  </div>
+</header>
+
+<main data-page-node-id="EMrOLV2ZVzGlnNCbzXlYsg" id="top">
+
+<!--pnid:AWZ6CTEM5g1jC2LemiCsK2--><!-- HERO -->
+<section data-page-node-id="UnYB8fHBw8dmV54RGOi2aB" class="hero">
+  <div data-page-node-id="knIE6dKaTVBgQqeY0dOP6H" aria-hidden="true" class="hero-grid"></div>
+  <div data-page-node-id="K1UCD2WEgcJQGxC4V3u5Oq" class="container hero-body">
+    <div data-page-node-id="GVK3rRQXSOrK6hlIoG53Cx">
+      <div data-page-node-id="7iVbxd59GVrO8XT0YNEzYG" class="hero-tag"><!--pnid:R6KJJliZXRHFwajgFJZHux-->海口经济学院 · 城乡规划 · 2024 级</div>
+      <h1 data-page-node-id="e4SXuv5y5uOD4UsyAsEQkQ"><!--pnid:WC44n7uR8gw2sqqOZXucrt-->曾文超<span data-page-node-id="ZoD4OvVxeL5qZxLtMXCcju" class="thin"><!--pnid:Qa6NNtnVJnBBVVvoTppIGE-->城乡规划 · 本科在读</span></h1>
+      <p data-page-node-id="GMfqz5V7w7b9PI9I2LxC1E" class="hero-sub"><!--pnid:FKKfEGfVRrT8KoQAM9ZdZG-->先读懂场地，再谈方案。<b data-page-node-id="qzCvIWndFyksqy02V4I5B1"><!--pnid:2xzyxqgu4UkNR3tXKKYHrj-->用地调研、问题诊断和图纸</b><!--pnid:gBDbtnp4ewAN5gHmGc1smy-->，把一片土地原本的样子，推向它应该成为的样子。</p>
+      <div data-page-node-id="CB7A7hXkrL6vQKpRtfWvcO" class="hero-chips">
+        <span data-page-node-id="oz46ADHnR5M1gwwhqzAvKp" class="chip"><i data-page-node-id="9NVI88hTkZK5PlzDxajP8j"><!--pnid:s9zztXM32eJNMDXs5UXI5v-->◆</i><!--pnid:nZyDVS3SzmFQ8cYWDGyxRi-->海南 · 海口</span>
+        <span data-page-node-id="0FZ92Ge6z6BbUfWCVhbIsC" class="chip"><i data-page-node-id="AmMDIaqm36haRZfPozGjS0"><!--pnid:TFk9R7rftg1MFJDJy9sj33-->◆</i><!--pnid:ysX0pEaa1O3Yo42HzrmCMb-->24 城乡规划 1 班</span>
+        <span data-page-node-id="tHZPUNESUxKK6Vv2LLxFFF" class="chip"><i data-page-node-id="bIhCxqjnhLEuGtefNIAd2H"><!--pnid:dORlb4VZUerkNq2KE6z2lj-->◆</i><!--pnid:VCm0JuDawUbJvqid1NLqkG-->乡村振兴</span>
+        <span data-page-node-id="H0INtUbdnUC3rKfdaP3hDz" class="chip"><i data-page-node-id="W18fo41SjLt7DKIJKX0ZMP"><!--pnid:s5fnrymxUyrSfAvOUusXoo-->◆</i><!--pnid:6sGMUdmQE33J4rkJaLoFHr-->滨海聚落</span>
+        <span data-page-node-id="gGIRxUIVYH9baodi5bLDCm" class="chip"><i data-page-node-id="S42e1AEuskdC8y6jmxEkHG"><!--pnid:ZKvy2ceGffKu2ePDwyERrb-->◆</i><!--pnid:D5TeORfzZtItzUV7Q7LucA-->历史街区更新</span>
+      </div>
+      <div data-page-node-id="zT2ohNA9EmgsonNkzptiEf" class="hero-cta">
+        <a data-page-node-id="ixz2iMZ6xd8qjt2vyudu5l" class="btn btn-primary" href="#works"><!--pnid:86HbL7vuXjIaKTYpt4MHX9-->查看作品
+          <svg data-page-node-id="H0UFxdrbSwzm6CxZVdskNx" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewBox="0 0 24 24" width="15"><path data-page-node-id="5NJEtnGm8ElzzZxAz5XSqh" d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a data-page-node-id="2JIf4AzK3NCSLcImYCx5z8" class="btn btn-ghost" href="#contact"><!--pnid:G9zg5uftXamycDnjCoy6OA-->联系我</a>
+      </div>
+      <div data-page-node-id="yzUqpQTBBq20sk7UQiGvBc" class="hero-stats">
+        <div data-page-node-id="viHpt7wi9FZqeNvH5byMqI" class="hs"><b data-page-node-id="SX3TwL6Q7A6q67zqXOCGnm"><!--pnid:jLQ3zEnVZhBQ6xy9QVPPPM-->04</b><span data-page-node-id="LTgMcAceiA25JrhIMmMQ7O"><!--pnid:Zp3Ah5A2298ZsjHEXNu9Nd-->套 综合设计</span></div>
+        <div data-page-node-id="rHhKVuXJdGzKPogPYSHscd" class="hs"><b data-page-node-id="tMlX19EASGGontf8qFHuAL"><!--pnid:cVe5R9QINJm6X8eAlyScrp-->05</b><span data-page-node-id="w7RjfIBuRPBQDe6y32DDIE"><!--pnid:k9w8Nx6YkKqIu8Jol6C4un-->张 A1 排版</span></div>
+        <div data-page-node-id="6yqvIcJa2XkLcOmChKtDj7" class="hs"><b data-page-node-id="HV3ONLTDW0MNmPWg6JdC1N"><!--pnid:V5EYrMcCAuM2dNqgaGPxr5-->81</b><span data-page-node-id="gFdgMNuiabGwhFU0Uhgj0S"><!--pnid:y1KyzwQuS02wooySsBHByD-->页 汇报</span></div>
+        <div data-page-node-id="G7jvPrugRygUbgxjPpPe3h" class="hs"><b data-page-node-id="gJ7FnAYt8i1YTJyEAHbvEH"><!--pnid:7NYTf3nXjU1jIatu0nTxUB-->04</b><span data-page-node-id="kPvl5HAsmTYkIHHR796lKm"><!--pnid:LcAUNE6gYtpbLGmZ3iVHhC-->项 AI 实践</span></div>
+      </div>
+    </div>
+    <div data-page-node-id="6DCWTTOhbLwN59GW653qpF" class="hero-portrait">
+      <img data-page-node-id="XhHBQTe2ajCP4D74HzOw00" alt="曾文超 个人照片" height="953" src="assets/portrait.png" width="820">
+    </div>
+  </div>
+  <div data-page-node-id="5Fv4kkhuoyQNp0rCmlrF8m" class="hero-scroll"><!--pnid:V7r8l5NjvDrnuIn00fCljn-->SCROLL<span data-page-node-id="NibTA05VMhDfq2rFSngd9A"></span></div>
+</section>
+
+<!--pnid:1MDzbdO2H39MJoey9S55sY--><!-- ABOUT -->
+<section data-page-node-id="3M7SqQlczuvy1s3e6JUqyh" class="section" id="about">
+  <div data-page-node-id="jA8lthgA1PPomHscEShn2n" class="container">
+    <div data-page-node-id="oVsQzVGCHAD6N1QLmA0bJb" class="sec-head rv">
+      <div data-page-node-id="yjjgzCZmPxZOLwz1YyvW7B" class="sec-kicker"><!--pnid:5e9WJrwF2XRJtD1qoopHsD-->ABOUT</div>
+      <h2 data-page-node-id="pASxM0NXcDhPON7k78PexM"><!--pnid:8zSC59jCtWUOj2dlqO2SL1-->先读懂场地，再谈方案</h2>
+    </div>
+    <div data-page-node-id="gxB9XUSMSA1pMhX8flKECX" class="about-grid">
+      <div data-page-node-id="qfRsVr5vG7J7c75wHKATDj" class="prose rv">
+        <p data-page-node-id="twPV0y06Xjtvgv83A56ZYA"><!--pnid:5xMp8LWffq1cWIXVdDY958-->我是<strong data-page-node-id="6zm4kTAI84hfJ4sF7BhgpM"><!--pnid:9SIVhuaR2Nxh0tpLuWK7aw-->曾文超</strong><!--pnid:YK0XhQuSNMs4Yp585FuamC-->，海口经济学院城乡规划专业 2024 级本科生。做设计时我的习惯是<span data-page-node-id="xQAi8Dhz96wHj4eQz4Jf5S" class="hl"><!--pnid:3gsfqWeLFIpNJaEc3fBfzm-->先做场地调研、再做方案推演</span><!--pnid:qKU8Ssla6d0JRnKA6SXs0I-->——区位、历史沿革、人群活动、现状问题，一条条落到图纸上，方案才有依据，而不是形式的堆砌。</p>
+        <p data-page-node-id="V8KL421ayYkZBwWoHT8p1L"><!--pnid:CtjYMTRXHJXsgA4pas8otd-->两年里我把重心放在三类场地：<strong data-page-node-id="SG9jWosPuqPCExssd4jHxT"><!--pnid:beBj94PYNhoSiDmZU5qF5L-->校园与社区的公共生活</strong><!--pnid:s7M71cF2lbo2UGFZHdABcg-->、<strong data-page-node-id="J1qFAWi5G7jLv5qvSizr0Q"><!--pnid:xo5Mcnv1WKEAhQBRSxGpHZ-->滨海新区的居住形态</strong><!--pnid:28jgbTCT2GHf75WU83WD1Y-->、<strong data-page-node-id="AhJI9LGLzeqaxSC4QzYyfd"><!--pnid:zHHTOF36fuXacX4wBwIypt-->历史街区的保护与更新</strong><!--pnid:VAODh6ja6GcXlkPOrL2rMO-->。从西苑片区学生宿舍区的功能补缺，到江东新区起步区的居住区规划，再到海口骑楼第三地块的社区焕新，我一直在追问同一件事：一片土地原本的样子，和它应该成为的样子之间，差的到底是什么。</p>
+        <p data-page-node-id="gkANHQ9DuRwkuGz1ZPDQhE"><!--pnid:dgB00CzX2llNHKzCO445wH-->比起把图渲染得漂亮，我更在意<strong data-page-node-id="GwBghPZN3eGKAmSW0GNi4N"><!--pnid:Uk7c1FksNZoGrS0hGMZD2J-->逻辑能不能站得住</strong><!--pnid:MBc5MQbjfZCqAjhrH9DEAE-->——为什么是这片地、为什么是这种布局、为什么这样的尺度对人成立。</p>
+        <div data-page-node-id="9m2qOAFTKVVGfvCDjoFfgE" class="method">
+          <div data-page-node-id="4ZzJLO02PZxW5kz3xS13ZR" class="mstep"><em data-page-node-id="S55LEScd2jolnK8L3GqY1K"><!--pnid:h87YpyrA3IOExKWaFmAH3r-->01</em><b data-page-node-id="jeUUYqfg45V0yZj1AKz5E1"><!--pnid:eStKclw2vf4nHcgwbruWdi-->场地调研</b><span data-page-node-id="PVatlwodzJvm428eXBixwk"><!--pnid:sPr3wBY6WMfyIIyF8rEAZn-->区位、资源、现状、人群行为，先摸清家底</span></div>
+          <div data-page-node-id="IUiRm8B3NDJV0nNMYngBDe" class="mstep"><em data-page-node-id="Sfn4hCZHsM1EgxNDgfJv2Y"><!--pnid:VJsKm4madZZPl9V16jY0a1-->02</em><b data-page-node-id="rzAS9cxW9P3Jp4zmiap2rr"><!--pnid:8R5HRnOLL5eq8By6rPKc0g-->问题诊断</b><span data-page-node-id="M84kPb3QQXFWfVqLbVxB0E"><!--pnid:VAaXAKZu0hSFKFVKmXINP2-->把现状问题归纳成可被设计回应的条目</span></div>
+          <div data-page-node-id="9wsJmGHumyxrsgg7LErY3i" class="mstep"><em data-page-node-id="NPWRsAxcd5Wool0TqdvPBU"><!--pnid:LvYBw1vQQqFdoHpSF0BJas-->03</em><b data-page-node-id="9KMwUOkYKgEV2UcYVKdCDz"><!--pnid:MpyjU5pMDwsGOQwqpqV6L7-->方案推演</b><span data-page-node-id="jPNGkjEj1xbeY3iH5Pkg3N"><!--pnid:tSYP50EFC0O0lN0fUNQ75t-->布局形式、功能分区、建筑形态逐层落位</span></div>
+          <div data-page-node-id="fzM8fCJP3Jx9UguPiGpiYA" class="mstep"><em data-page-node-id="dbIIWSpG4pyexTXCayn4vA"><!--pnid:vN9a4Knmo109vdLo20GnuT-->04</em><b data-page-node-id="d17BDqjks0kMat6bHABsi8"><!--pnid:IaRa0C2iyQ74YALP4E9WYW-->图纸表达</b><span data-page-node-id="0O9Ev5vEkqEFjyn0a68IFF"><!--pnid:TeFu5NcfOQfj8r2VueWoin-->总平面、分析图、效果图到 A1 排版成册</span></div>
+        </div>
+      </div>
+      <aside data-page-node-id="qZvJ8SLsLfG3VhSAEKNvLD" class="side-card rv">
+        <h4 data-page-node-id="VGPO23SFKrI9BsK8ZabWjR"><!--pnid:jGRb5r9VSmVMaCWmdIi7p4-->关注方向</h4>
+        <div data-page-node-id="y6GVDdr4zs9wNoNjZ45phT" class="focus-item"><b data-page-node-id="vKdM6ucVaACb2c3IU5Txvv"><!--pnid:DGtWvjowcQLk3DF7Hm2dqh-->乡村振兴</b><span data-page-node-id="RLm3W6OA6XpBsSBOpYhpqi"><!--pnid:1JCPI63HkZ11NaV6dSKeNG-->滨海村落的空间组织与产业植入</span></div>
+        <div data-page-node-id="GdPRtE93y9UmFwMuDxaHJT" class="focus-item"><b data-page-node-id="VBWCV2UwSX7Hx7xUkMLPWF"><!--pnid:QtEHSeQDNp40zScIMWgedU-->社区营造</b><span data-page-node-id="4WO71GYrNV7PvlwavmWD9k"><!--pnid:usjJ67GcV3QDR1NRsTTnLH-->公共空间如何承载真实的日常活动</span></div>
+        <div data-page-node-id="p6Eh1pQajggEc4UqPW987m" class="focus-item"><b data-page-node-id="WMWti0QWae0BMxt5686uem"><!--pnid:QIlQBW2j6LSet0s13qcD3p-->历史街区</b><span data-page-node-id="VcNKi3uN90iynUgSVwzkzk"><!--pnid:3oPf5wwjxVB4fO7RjOiIcV-->保护与活化之间的尺度把控</span></div>
+        <div data-page-node-id="ULgsw1RlClQLMduNXC0Qqa" class="focus-item"><b data-page-node-id="UMDE7WUYl3BoBP2xMtv6ZJ"><!--pnid:silF9xWFrbhHCV90zanHCK-->场地分析</b><span data-page-node-id="FoRKjjnpa1BJX2Sre34D9l"><!--pnid:f8TARY6qKxqXcbaG59WLfL-->把调研结论变成图纸上的依据</span></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!--pnid:EF4s6kKrmeC0a7hLuS2eP3--><!-- RESUME -->
+<section data-page-node-id="5LFy9SXQOSD4HjIm5peNdd" class="section" id="resume">
+  <div data-page-node-id="PsH0dkCLm512GYG80HYRaI" class="container">
+    <div data-page-node-id="uiOkXg29eq5f6svtWw6mR6" class="sec-head rv">
+      <div data-page-node-id="Tbn6U0y9LJuozFUXqw7EA1" class="sec-kicker"><!--pnid:5PeksbIckZI4bU2FgcXSgz-->RESUME</div>
+      <h2 data-page-node-id="Bdpsv8kW0sIQXy5yUkDI2I"><!--pnid:f1gMyQAfdWCF4dRIiUQdUn-->简历</h2>
+      <p data-page-node-id="XxUgzjC7LxHB7j3OKYLr9q"><!--pnid:vaKeNVup6azBuYvIBAkWwf-->基本信息、教育背景、能力结构与项目经历。</p>
+    </div>
+    <div data-page-node-id="5zjMrqBCUS3eTCLxf98BaR" class="resume-grid">
+      <div data-page-node-id="fsbZwvurymIoQcR5vGu89V">
+        <div data-page-node-id="gkhVIirIVSdNttLFyxZpS2" class="panel rv">
+          <h3 data-page-node-id="hmq7TPxqWiOEW7ZbZs4goA"><!--pnid:dxr0Ms2Xy48Uz2nOAnNEis-->基本信息</h3>
+          <dl data-page-node-id="1steZZePtbNCnypSseGgyP" class="kv">
+            <dt data-page-node-id="BvP94j5jWMR51nv3WvfM7x"><!--pnid:ccTNotnpGJl9g6VYKLO1fJ-->姓名</dt><dd data-page-node-id="48MYjyzupsSTYqCeineOAK"><!--pnid:O1aoRcj0wbkaGtSUUv2wqp-->曾文超</dd>
+            <dt data-page-node-id="gRjjML3vkvgnOuFiauUwA8"><!--pnid:1X3HtKqXPzQmteoMFV5N6c-->专业</dt><dd data-page-node-id="V7XudQwbEdmT8a7Syanx7O"><!--pnid:XHaG2yJgNsqrTkcpZDuOSW-->城乡规划</dd>
+            <dt data-page-node-id="1VKkMdg2Wgzz9QWPokIDcm"><!--pnid:Rday5M5TAQHX0ERvWJXXvN-->班级</dt><dd data-page-node-id="TKhZfp9xFC0KmHtvYtSPo2"><!--pnid:GMoiQDH3mHjOYOLCv3e84v-->24 城乡规划 1 班</dd>
+            <dt data-page-node-id="ClLd5oaodb842UbUbb3M1h"><!--pnid:rdmou1txmonUwBmsjcmaJY-->院校</dt><dd data-page-node-id="IoylIa1QnwFzupWw4FFSW8"><!--pnid:3vFCChbOA3vPZjk0njHni7-->海口经济学院</dd>
+            <dt data-page-node-id="oc40KieSj2GB40ipZhQYny"><!--pnid:QpQlTy4vEHhWoZRJnOBrXe-->学历</dt><dd data-page-node-id="RW27PIxoldnaZXY98jDwMJ"><!--pnid:IidDlTYJl47bUTvY0JjTS4-->本科在读 · 2024 级</dd>
+            <dt data-page-node-id="YLdYcLwOgqMR3UH6dUfXRU"><!--pnid:Oncak5I4sZGimpPyWFjl5F-->城市</dt><dd data-page-node-id="aF0zQ2km4u3IRNoQNccKLV"><!--pnid:qwQoeRiqJR1RiO3t0enLPD-->中国 · 海南 海口</dd>
+            <dt data-page-node-id="NFV3m8YmplhUUNNrGEHtfz"><!--pnid:cwf0nlmXszlmB7A6MjAHO8-->邮箱</dt><dd data-page-node-id="BgbZIqe6CDAghVbKfaQz10"><!--pnid:51LTCZxr7G3J4D4yKmpxeK-->3320164681@qq.com</dd>
+            <dt data-page-node-id="GcZfiaCsRbYF1XRXMN1OCp"><!--pnid:1UHvev9jNfQy1GJQZMpsA2-->电话</dt><dd data-page-node-id="gUyHVAsiVOtSNvzdsu8uez"><!--pnid:xGStVh1LpR93hvyS69Hi4q-->19389932741</dd>
+          </dl>
+        </div>
+        <div data-page-node-id="UzcorA1Ng8PgFaCiC9qv94" class="panel rv">
+          <h3 data-page-node-id="vCQzumqGgUp7Cdat6ot6W9"><!--pnid:DB3Tlh0XM8AxF9XL6SVILi-->教育背景</h3>
+          <div data-page-node-id="SPs1rdCK6gB0rja9rGhVJP" class="tl-item" style="display:block">
+            <div data-page-node-id="mgY7AMCPMv6m4p3HD6OPLp" class="tl-body">
+              <h4 data-page-node-id="6XH5yuiQGNkjo0UokcZTem"><!--pnid:6Wcg33lYJQjUn55sym1uZG-->城乡规划 · 本科在读</h4>
+              <p data-page-node-id="EyRLhi90lrfNsbmUC4RwKP"><!--pnid:XhSrbKyiJ4cOGp9cHq6U8c-->海口经济学院 · 2024 级 · 24 城乡规划 1 班</p>
+              <div data-page-node-id="7QdWLUZdDRyuVqlT7PXuyV" class="tl-tags"><span data-page-node-id="NuZE8SA9CvmFURylRsFSyD" class="tag"><!--pnid:TgDszmaQ2mKae37mLNfpeR-->2024 — 至今</span></div>
+            </div>
+          </div>
+        </div>
+        <div data-page-node-id="W9MKeV9omALB1euKUoTfpf" class="panel rv">
+          <h3 data-page-node-id="PP5DGz4oKNPI8LZuCmnN88"><!--pnid:sgrMtg1SU6xfXxSfbyJqXj-->作品索引</h3>
+          <ul data-page-node-id="DmHbjP2BpIikOCtkT5c4a3" class="idx">
+            <li data-page-node-id="pitpi2ccp4fQRHQ25Is30L"><a data-page-node-id="qWi4e617j49pKqfONOqYTA" href="#w4"><em data-page-node-id="ITdO8NMzQa0i0bplIXoZzv"><!--pnid:nmMKQgZzk84uef5y5W3zeQ-->01</em><div data-page-node-id="Wzwma5TOz0szywxSxpsr6c"><b data-page-node-id="RztOvt8fIFQ00sG5Lc4bMk"><!--pnid:yUYXnz1WArqQ49uY04yOWa-->海口骑楼改造</b><span data-page-node-id="8eolUBaS7037BphYdfd2iX"><!--pnid:o4HSB4KNpSZVB4rBZoERkJ-->2026.07 · 历史街区更新</span></div></a></li>
+            <li data-page-node-id="WWKVqn8AND0MBjjcA0QxIa"><a data-page-node-id="dz04WvHEjwgnquikqfj5wH" href="#w3"><em data-page-node-id="MqvCjCUjIFap0y3T6VAsaN"><!--pnid:vKms9qnqfuR9KUDxi11Uxk-->02</em><div data-page-node-id="yz4OB9aiTT1G3xfovZN0dX"><b data-page-node-id="L8B4RmjE6Mb5lisTwLNyp3"><!--pnid:VEcdoOlcxcOGi4c2HbSGQQ-->绿屿生活居住区</b><span data-page-node-id="AEBPu7MLNCrRY7TtA8MyCL"><!--pnid:GFJaLSIQl26Cx6pTrbjUm4-->2025.12 · 居住区规划</span></div></a></li>
+            <li data-page-node-id="WsVHz093y4vCcqvE8aGPBl"><a data-page-node-id="oiQF9Qu1ISxZDXKExgMTsM" href="#w2"><em data-page-node-id="PkSTNcNUowe7QI91sreIOv"><!--pnid:WbmFCeEmFfwoBECcFbfbSY-->03</em><div data-page-node-id="hEhuqoOHRGJTEPG0mL8GnH"><b data-page-node-id="4BKIc1TzQ1E3bNa1UBoIF1"><!--pnid:dhv6R5UyK6HX6y4aZEoF8N-->新青年理想社区</b><span data-page-node-id="pQSbRCYy2P5Nae3oinAYpC"><!--pnid:cwJJT62cuQHPMwSii1fAoA-->2025.06 · 社区规划</span></div></a></li>
+            <li data-page-node-id="QeeXoG1evltgqigQ5pR0Es"><a data-page-node-id="HZuGb2lBL1JKahlf2BwtGN" href="#w1"><em data-page-node-id="RTcnzw70v1LtdJZSJIXpGo"><!--pnid:3WNbrzsHshQ7tf5rvULLGQ-->04</em><div data-page-node-id="UujjugV0dchxgNy0VoXT0m"><b data-page-node-id="yLmNuaFv8MKCseozG6gHSc"><!--pnid:XgybSsB9ySczWz76257IDq-->茶馆 · 校园小建筑</b><span data-page-node-id="XhvE7EU5ZJxgi6QD9Gpt6u"><!--pnid:Z947ND2fdiGgVb2wnmMGGJ-->2024.12 · 建筑设计</span></div></a></li>
+          </ul>
+        </div>
+      </div>
+      <div data-page-node-id="JcFbbFMvpnut8sYdp5EKz0">
+        <div data-page-node-id="ByIOYCpOwVPwWOCyoTvNq3" class="panel rv">
+          <h3 data-page-node-id="HDPyCdXD5z7cQBIPJX497e"><!--pnid:BIXe6LXD9LPp5xuXaK4rOY-->能力结构</h3>
+          <div data-page-node-id="N8SRhCf2QB1EuVxfJXIUY2" class="bar-row"><div data-page-node-id="PHFfVZPUhzx8YaQWFm4GoX" class="bar-top"><span data-page-node-id="mZOprfmvXRv4c8KC0DrBVP"><!--pnid:tmg5PMDVufLH7FZ1yyAjrU-->场地调研与现状分析</span><em data-page-node-id="WuRRAYft7654i135CiGxZY"><!--pnid:KOolitrIPNLfw7emtRjVlD-->88</em></div><div data-page-node-id="H1X3exddr5ZJRL9Ai4Be8a" class="bar" style="--w:88%"><i data-page-node-id="hWW3LJs6sBgVut9a0GV8ry"></i></div></div>
+          <div data-page-node-id="tL7J2U117bltE9Yj5p8nMP" class="bar-row"><div data-page-node-id="Y7FVj1jVz6TaVj3znbFi96" class="bar-top"><span data-page-node-id="ZzBqUc8FduvCdOQcm9D9lv"><!--pnid:9VZNwIgVUUT4gQmr55HD3o-->规划方案与总平面推演</span><em data-page-node-id="iTLeG8mFypcijK6C1wQIur"><!--pnid:qaTkVOmIEMemm0y0jPFgGr-->85</em></div><div data-page-node-id="tuCuhHmIDrzFhiLG3U6AFq" class="bar" style="--w:85%"><i data-page-node-id="R44PForMhvpPLA5xL5FCWk"></i></div></div>
+          <div data-page-node-id="hmbiXHyvRUTQ6jq8Gu02Xu" class="bar-row"><div data-page-node-id="dQwyLWzcnPkgP22K1erVN9" class="bar-top"><span data-page-node-id="y4P02rzPD4q0MtAGInlrWn"><!--pnid:zkfXCoOISYmzMo1ehsMf9q-->制图与图纸表达（CAD / PS / AI / SU）</span><em data-page-node-id="iYcJMm2l84SmS21y4f7zTi"><!--pnid:kuSQuUf92Akk2OUTIAX0E6-->82</em></div><div data-page-node-id="DpooFWiFlduV6Ohzd2holz" class="bar" style="--w:82%"><i data-page-node-id="QXzP2PYjgN6242xVi1QWcx"></i></div></div>
+          <div data-page-node-id="tBNhWMIonxgXpHm7cvwsBO" class="bar-row"><div data-page-node-id="ik7jegyXLG4bKwTXhzAxvj" class="bar-top"><span data-page-node-id="QoQ8wVMKgU9ACKOYXC65HY"><!--pnid:JWgvE8XN8ttC9I0l5ggfMR-->汇报排版与文本组织</span><em data-page-node-id="GlApYA4QLBXXuFB9nxTmnC"><!--pnid:k2GMTUIlxh0eonFBR4EyM9-->80</em></div><div data-page-node-id="9Xww5fUwZBUvNb6UngTXN9" class="bar" style="--w:80%"><i data-page-node-id="9Tw5mPkK5Py7ZmTksNG8JY"></i></div></div>
+          <div data-page-node-id="jK7Abog55ejhF2R1AJHLZY" class="bar-row"><div data-page-node-id="n1lpVo2EAo4fcFa2Miw7V2" class="bar-top"><span data-page-node-id="WFWzG1mts0exiJE4RzybvJ"><!--pnid:G7nLHXoMVnP9riGmBEZnRD-->效果图与鸟瞰表达</span><em data-page-node-id="xahlJH8RIEzjxJcGnpaeDT"><!--pnid:p53tnMSz2wOPu7jrHgNcQu-->76</em></div><div data-page-node-id="zc2PHnidKYA1JJHPgtyytn" class="bar" style="--w:76%"><i data-page-node-id="yJWvc5f63Fz9SE64xQQIat"></i></div></div>
+          <div data-page-node-id="htOAXfP0SvG9sLWeYjmOy8" class="bar-row"><div data-page-node-id="tpaSv0XkS1SKkFkywlgkIj" class="bar-top"><span data-page-node-id="6xpSnhNWURtLQrxjF30bFQ"><!--pnid:YC5biTPkXWdIOLlKuvX3MI-->手工与 3D 打印模型</span><em data-page-node-id="gTEVD2qJKBrB2FILI1LJBS"><!--pnid:0K76dNu3yZaBYy6KBort7I-->72</em></div><div data-page-node-id="1iLLYMZ8uyjX7LlfwfcltJ" class="bar" style="--w:72%"><i data-page-node-id="RN0XdPxPt2ZeCWZWptfwXu"></i></div></div>
+          <p data-page-node-id="kon4eA47lwGlIeiqa1XZSs" class="note"><!--pnid:4l5uLrbbGpobEZ53bFUuhV-->熟练度为自评，用于直观呈现能力结构。</p>
+        </div>
+        <div data-page-node-id="lrNL8QdsGSFW6N9xxbOT7J" class="panel rv">
+          <h3 data-page-node-id="ka9tubnmYvuqXBARpnRraD"><!--pnid:E65T3spTNutug1EvLzhsaI-->项目经历</h3>
+          <div data-page-node-id="mKxC2olRTblGywI4vcJFlN" class="tl-item">
+            <div data-page-node-id="x2tySZkuiMhKJfaCO8x9Oz" class="tl-date"><!--pnid:JLtc1wOoK5JEDuRIbOBpJk-->2026.07</div>
+            <div data-page-node-id="1KMxZFwRPKecd9cdNTyRRp" class="tl-body">
+              <h4 data-page-node-id="69D5rzNQnIsgGMZT7klrNJ"><!--pnid:GcEUg1EL5PIjCpRpuFWVlL-->海口骑楼改造 · 宜居共生视域下的骑楼社区焕新设计（第三地块）</h4>
+              <p data-page-node-id="MP2rThaZUup14h2XFQlE0K"><!--pnid:n89IAX8UWvRuU528HfadTt-->历史街区保护与社区更新。梳理上位规划与历史沿革，诊断慢行系统、人车混行、风貌保护、配套设施四类现状问题，以保留街巷肌理的策略完成总平面、分析图、鸟瞰与节点效果图。</p>
+              <div data-page-node-id="ZxQ8kL3gGGyd8Di71wds8M" class="tl-tags"><span data-page-node-id="oyZzH3IuLnVfrkgyLbpXZV" class="tag"><!--pnid:TpG5a6woyduRdZmNb9M49V-->历史街区</span><span data-page-node-id="5zA8CeugsDbRN6DdNfqU8W" class="tag"><!--pnid:IjN7651JLlpPDgqPMgRE1U-->社区更新</span><span data-page-node-id="qHpBhzn0qCGfibjeRTp8uf" class="tag"><!--pnid:RjCfCRz6mPaLh8Ee6SrEW4-->A1 排版</span></div>
+            </div>
+          </div>
+          <div data-page-node-id="PPV3TkO7mjj4qgVJJCDjaN" class="tl-item">
+            <div data-page-node-id="0fXpxucDq3BfdgwACpIarw" class="tl-date"><!--pnid:XD5ATsnZr7R2Y6GoecAqE7-->2025.12</div>
+            <div data-page-node-id="9lqPtZ3I4jEd8PPLy1Vpf7" class="tl-body">
+              <h4 data-page-node-id="3nC7H2kzUmW5qJXeuHtmP2"><!--pnid:CHm0xoZ4EITSy4QPXvdnmY-->绿屿生活居住区 · 江东新区起步区居住区规划设计</h4>
+              <p data-page-node-id="PeHSsW3lMlZd5JyeDHYpiv"><!--pnid:CYgYS4MeL5oYuCdFHKoo6W-->基于绿色理念的居住区规划。基地位于海口美兰区江东新区起步区文君村，从区位、周边资源、场地与人群逐层分析，落到片块布局、垂直绿化建筑单体与节点效果图。</p>
+              <div data-page-node-id="jJL6IubBHfapNQG49imupd" class="tl-tags"><span data-page-node-id="mhRvP0NKtsAHY0NvI5bj9K" class="tag"><!--pnid:sno9EnqCCy9isTIEB3ag0d-->居住区规划</span><span data-page-node-id="kWS27ScjiykULek2MCu4Vs" class="tag"><!--pnid:OArmfsXKQBx460o26arwip-->绿色理念</span><span data-page-node-id="4gdu7PqyXPsGkXOeoCj4Je" class="tag"><!--pnid:ISJToVLgUuVUcymSj96EUl-->效果图</span></div>
+            </div>
+          </div>
+          <div data-page-node-id="1fODpj2YB0teCBT1m7fQF0" class="tl-item">
+            <div data-page-node-id="qaWctDxV6PjKwUAtfAraWt" class="tl-date"><!--pnid:F4zMEba5LNhNUxAUtEbAWK-->2025.06</div>
+            <div data-page-node-id="rMPm6WJ6yk3lJ4pafaPjKb" class="tl-body">
+              <h4 data-page-node-id="X54cJsI1VBxbLaM0zHSkxd"><!--pnid:YD6FsHqw4OQZZiPhPxD6To-->新青年理想社区 · 青春筑梦，共创未来社区</h4>
+              <p data-page-node-id="fwnv4YBSL5Pax3AcNxIgqD"><!--pnid:KOyPGUIpOuf4lGy40lKTrY-->校园西苑片区更新。以 18—35 岁新青年为使用主体，划分居住、学习成长、核心创新、活力社交、休闲娱乐五个组团，完成功能分区、道路交通与总平面设计，并以 3D 打印模型校核。</p>
+              <div data-page-node-id="TZmflYZ2vAuN3WLe6lYVLy" class="tl-tags"><span data-page-node-id="PIWHrd1ElDLLw2omfPRg4z" class="tag"><!--pnid:UTx4ZobR5wuYk19J6MvVj5-->社区规划</span><span data-page-node-id="M8midcDUXrWSP2d8GSoea8" class="tag"><!--pnid:VFk9PT0pt05WVTzkIOLFxi-->功能分区</span><span data-page-node-id="1J5s05548SmIBPLMUlz5nI" class="tag"><!--pnid:rcPDqJUDhlwe7KuQuXXmeC-->3D 打印</span></div>
+            </div>
+          </div>
+          <div data-page-node-id="6eqs5KcBb2wBvWQNU3PZac" class="tl-item">
+            <div data-page-node-id="6aHSMKOmlbJ0nQ4UnHU3v6" class="tl-date"><!--pnid:ls9LtfCd9HpWCIXFNW5Y8G-->2024.12</div>
+            <div data-page-node-id="vlaHc6MB9OMyvaTA6rQucc" class="tl-body">
+              <h4 data-page-node-id="EwBCRmz21bMxpuhriSR795"><!--pnid:RVutWZB3Zqc9cgHEf53pBB-->茶馆 · 校园小建筑设计</h4>
+              <p data-page-node-id="ZwfLWsUFtVcxKTSUaWwUmE"><!--pnid:P5ImEbRro2ZTJqRHeAo9mo-->校园绿地内的两层茶室单体设计。平面、立面、剖面与总平面全套图纸（1:100 / 1:300），配手工模型推敲体量与空间关系。</p>
+              <div data-page-node-id="nUVGJ9PkffuXkrUaRka5z1" class="tl-tags"><span data-page-node-id="kOMPVy1MPAx6w7gyoZxilR" class="tag"><!--pnid:iy1kafAPAQ5AlBjKbxoBWd-->建筑设计</span><span data-page-node-id="dJ4aCX5qTcsPdHomejrvIM" class="tag"><!--pnid:0QuB0EZN3y4X5SBlme3Kl6-->手工模型</span><span data-page-node-id="CPuMsi6hu45vkwAeHeGauO" class="tag"><!--pnid:FxuSK8uTMFHdzYrysx5nGZ-->制图</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--pnid:mJn1Vud2SBYeWqbKEzAfaf--><!-- WORKS -->
+<section data-page-node-id="aCPIIINqFh66eiOB6OHheu" class="section" id="works">
+  <div data-page-node-id="gsoaM4t7hacSNXbb6hW4F8" class="container">
+    <div data-page-node-id="kOUSfk1iJYBHhzhV5GS3dt" class="sec-head rv">
+      <div data-page-node-id="QXg0w1Wn4uhKTk47noAoZu" class="sec-kicker"><!--pnid:E5C9ncozfNbxWE1eMr8E3x-->WORKS</div>
+      <h2 data-page-node-id="R6dkaLEKV8D86hkIbZaJ9T"><!--pnid:OKRpTIr4wYL0guy4hzEFUl-->作品集</h2>
+      <p data-page-node-id="XcjXyeA0SiVboS4Wii78ga"><!--pnid:jFwQyLrp4gtvNLjR0p1UFq-->四套综合设计，按时间倒序。每套以 A1 排版成品为主视觉，下方是该次汇报的完整页序，可左右翻阅或点击放大。</p>
+    </div>
+
+    <!--pnid:wrhpwRYlyE87z6dS21AJHV--><!-- PROJECT 04 -->
+    <article data-page-node-id="KEnhDF2oEZzr6PcTp0ijbA" class="work rv" id="w4">
+      <div data-page-node-id="Y975uRfdNx6bGwPLhtTKgO" class="work-head">
+        <div data-page-node-id="chLwqJaG89iKadV2EWgLPS">
+          <div data-page-node-id="u55Imp1L15rA7oofwZOsyt" class="work-kicker"><!--pnid:NN8Bshf0dWPjIFngRDeQvF-->PROJECT 01 · 历史街区更新</div>
+          <h3 data-page-node-id="PsRd8qM8a0Qu8Pz9VtFFNg"><!--pnid:RdlMKYWdWlVFDytaUiD9ni-->海口骑楼改造
+            <small data-page-node-id="cIuxteO0mkNvT3JDpWIRLl"><!--pnid:r9V8fQSYw4nUe2CnVb4mVI-->宜居共生视域下的骑楼社区焕新设计 · 第三地块</small>
+          </h3>
+        </div>
+        <div data-page-node-id="Y2l3iITMC8ZeXlEuBooJZv" class="work-meta"><!--pnid:DNWkscZHUaQbVp8QyeZ3OY-->2026.07<br data-page-node-id="w4hZgIV0fTeAiJaqG9dceU"><!--pnid:fJ7ByCcNE08VjDytbyCBiY-->综合设计（四）<br data-page-node-id="dP7XHDaXRS8LwCtpeoHylX"><b data-page-node-id="xDRGlJS8MyMa9ISYPCQ8kz"><!--pnid:gQKexP3UcP9cYztX0kqlBg-->第三地块</b></div>
+      </div>
+      <p data-page-node-id="WBq5jmWLDKg3AkuVs5pq4a" class="work-desc"><!--pnid:srfa0L627AKrm6Ymqu0eXG-->海口骑楼历史文化街区第三地块的社区焕新。先把问题摊开：<strong data-page-node-id="PdyDPZ2tCt5quWaU0bXrup"><!--pnid:7AhYTLCP7n3hdD8FYMciAo-->慢行系统不成网、街巷被车辆挤占、骑楼立面老化、适老化与便民设施缺位</strong><!--pnid:lLdO8u143lRTPjxyzpNbKo-->。策略是保留原有街巷肌理与建筑立面，做小尺度慢行系统，把街巷空间活化成长廊，再把商业旅住与文化展馆植入，让保护和生活同时成立。借鉴上海新天地——不拆重建，只做内部现代化更新。上位规划层面按国保、省保、各级历史建筑与古树名木分级分类保护，构建全覆盖的管控体系。</p>
+      <div data-page-node-id="nZsBUghlpJGBrLQCz2ZacQ" class="work-tags">
+        <span data-page-node-id="aLP8f5VFER50lJjk5cNTGw" class="tag"><!--pnid:SbGF8mwRfzhLsul3baC7JT-->历史街区保护</span><span data-page-node-id="4LzyXqGHxyYiQFS7FfJXG5" class="tag"><!--pnid:wQVJLOrjp9W7X8TlggUaA4-->社区更新</span><span data-page-node-id="d5UREtYjyufHdXzvZ5xaje" class="tag"><!--pnid:Xoez4Hq6kKnq3n2pGElzmR-->慢行系统</span><span data-page-node-id="QS3wqRnrEzMTWveaMAzLuj" class="tag"><!--pnid:2pOMJ3L8LaMnj3zQf8JYvN-->口袋公园</span><span data-page-node-id="X1i5tk5DxbZnjgUU458d8J" class="tag"><!--pnid:LvDZAV6ZTDhlEw5Vn86zUU-->A1 排版</span>
+      </div>
+      <div data-page-node-id="n8xqDwQfuJuOMXWmN19tId" class="specs">
+        <div data-page-node-id="pD9NraNSVFyC5EdQRLfOyy" class="spec"><em data-page-node-id="uctneYTizQVNFnJ3enOMrW"><!--pnid:iBkJWVkem1oSDNP2nLFqWy-->DESIGN</em><p data-page-node-id="zCT0HyYGS10xinCJ3oydct"><!--pnid:v1SFNbNcVC0k329aS5jIwR-->保留骑楼街巷肌理，用口袋公园、街巷公共空间、社区文化节点织补日常活动场地</p></div>
+        <div data-page-node-id="7FOJ5SkP7nBM4jPUUf6KKK" class="spec"><em data-page-node-id="4gieNPbkMWt6Iplbmfv2T2"><!--pnid:lfpE1lf4pZqOni8zYXZZw4-->PROGRAM</em><p data-page-node-id="9lbUWXVGifP9BxXz8ZNaUo"><!--pnid:od9HyjsLJaVzFj8t2lseoQ-->商业 + 旅住、商业 + 文化展馆复合植入，保护与运营并置</p></div>
+        <div data-page-node-id="Dxf2YLnEwASbImDlJoW43e" class="spec"><em data-page-node-id="Nha9iUMFy0cUIdL70UWtM8"><!--pnid:gNkJwS7in3D65SgLjNkqNe-->DELIVER</em><p data-page-node-id="hHX5mpufqipNM1CC6KOlBy"><!--pnid:VU4L78IeDnY3uH5oRcR7eS-->总平面、道路交通与功能分区、规划结构、景观绿化分析、鸟瞰与节点效果图</p></div>
+      </div>
+      <div data-page-node-id="8dcUUwwM0njJIes8sZlyzW" class="posters">
+        <button data-page-node-id="ujS2T6bqz6dHdT1PcMw2hr" class="poster" data-i="0" data-lb="p4">
+          <img data-page-node-id="xPJV2dv62DJiYHgEBPXGQL" alt="海口骑楼改造 A1 排版 第一版" loading="lazy" src="assets/poster/p4-a1-1.jpg">
+          <span data-page-node-id="gE173rO36BPwyzCqgXadgg" class="poster-cap"><b data-page-node-id="MiJwCykz6kL0RxJk3Q22wl"><!--pnid:ZBQdFqUDnamCLPWwHlyz14-->A1 排版 · 主视觉</b><i data-page-node-id="0gMNO23dTOg7WBVMcIvTSQ"><!--pnid:Qzr6mR22pNpv8ZrJzIXPGb-->点击放大</i></span>
+        </button>
+        <button data-page-node-id="fAHvie00LstSKoOtTqpxtm" class="poster" data-i="1" data-lb="p4">
+          <img data-page-node-id="2J6Mo0AtWHK9mkBsudnGdz" alt="海口骑楼改造 A1 排版 第二版" loading="lazy" src="assets/poster/p4-a1-2.jpg">
+          <span data-page-node-id="j0RG4kDCJBipZidbBuqowV" class="poster-cap"><b data-page-node-id="BZVAyq5UbhTCZqUoD07DwS"><!--pnid:SvaHRA4o9Gs3Xhy847H480-->A1 排版 · 总平面与节点</b><i data-page-node-id="siQvXSEh7e8C2OExgqmPp4"><!--pnid:oTpEVpDJORJMvsI2nBX8GF-->点击放大</i></span>
+        </button>
+      </div>
+      <div data-page-node-id="GGO5ivxOlOTjDpFj3HwSIl" class="deck" data-deck="p4">
+        <div data-page-node-id="yJWFvQTj6isi1zwcLFkuOd" class="deck-bar">
+          <h4 data-page-node-id="BegwNJquCHFyhz20MIFP7C"><!--pnid:Vl4ANMesL15BZNauUjFEII-->完整汇报<em data-page-node-id="J0SD8HpXMC7iWlZmiqXahP"><!--pnid:pQOPPstgKl272MhBs9jInQ-->32 页</em></h4>
+          <div data-page-node-id="3zMVPxuUf8KnZjJGftM5c0" class="deck-ctrl">
+            <button data-page-node-id="4MBzNL3HC5X0PIWPgDxk5Q" aria-label="上一页" class="ibtn" data-scroll="-1">
+              <svg data-page-node-id="NLPRiiGtzD32iq0d8BVBUw" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path data-page-node-id="TRfK32WU4AdeDGOlq4vVc0" d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button data-page-node-id="dWvxAqk4wyyj8bxoI8FRL8" aria-label="下一页" class="ibtn" data-scroll="1">
+              <svg data-page-node-id="ZBEsjCUFznt2qEi1vjcprE" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path data-page-node-id="SDMr0GVJsAkyXQ6Qd1L39R" d="M9 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div data-page-node-id="gAPvYUijjcSuBsrljFfUQz" class="flow" data-dir="assets/deck4" data-n="32"></div>
+      </div>
+    </article>
+
+    <!--pnid:SDci5Q5sC6yjWG9H485L5e--><!-- PROJECT 03 -->
+    <article data-page-node-id="inSVbsZwZQdrVvEJrcZYWg" class="work rv" id="w3">
+      <div data-page-node-id="oPCyNIYoUgr848ESpL1boU" class="work-head">
+        <div data-page-node-id="5nA033wLVfmeS7nNiQV6IA">
+          <div data-page-node-id="5vH0kaqIU2s9oAixudH1OL" class="work-kicker"><!--pnid:Ul3m3ziLINkgTSHSWhVOYi-->PROJECT 02 · 居住区规划</div>
+          <h3 data-page-node-id="bQFdDfGdzFESP2un262tK0"><!--pnid:9VdHkJMccaaVncCivGq0Ik-->绿屿生活居住区
+            <small data-page-node-id="gSy4PjOgnCE8K6xqTpBGxG"><!--pnid:4qHPII64PujNVzQFTY3H0M-->基于绿色理念下的江东新区起步区居住区规划设计</small>
+          </h3>
+        </div>
+        <div data-page-node-id="eX6amou9n2Yc8zpIIUSANN" class="work-meta"><!--pnid:Ex1oO0wr5ORVXdK2tg6qpe-->2025.12<br data-page-node-id="I9RYUmWNnaIryoT5j9xeJY"><!--pnid:Dn0LdJU6sxyHL0MhU5yJvo-->综合设计（三）<br data-page-node-id="IKZfYVewn1HWjXYAUvo1HC"><b data-page-node-id="C5u6c1hjr1wnnNazjHG0oV"><!--pnid:s5pAJeUbvcuxRqu08Ujg8S-->江东新区起步区</b></div>
+      </div>
+      <p data-page-node-id="8aKVIlrZMuEmK5plI08SfQ" class="work-desc"><!--pnid:iSjj7S63qDpmTSZVDS0xev-->基地在海口市美兰区江东新区起步区的<strong data-page-node-id="mpqE2u9hjH5HkwYhwMh09U"><!--pnid:KZddBE4XGTxCp7ceQgX9ys-->文君村，紧邻江东大道</strong><!--pnid:oRR9tVx21EUsdVtn6GKDYE-->。方案以绿色理念为主线：建筑单体做垂直绿化，居住与商业办公分区明确，用环形路网串起各个组团，把口袋公园、屋顶绿化和步行廊道嵌进日常动线。前期从区位、周边资源环境、场地现状问题到人群行为逐层分析，借鉴万居·榆溪印打破传统居住区思路的做法，最终落到总平面、规划分析与节点效果图。</p>
+      <div data-page-node-id="SCWf7J33YgOjCkXAsDm0Hl" class="work-tags">
+        <span data-page-node-id="8o73aMcX1y4tpbwSXHm4LF" class="tag"><!--pnid:GDBDbVSQnERaM7u1kIpNTt-->居住区规划</span><span data-page-node-id="No9odAMiOOYs2Xnbbvm90N" class="tag"><!--pnid:o2CxPxB521n5uqdgl25aVP-->绿色建筑</span><span data-page-node-id="XijzaswkS3ecKxSxbdpKKQ" class="tag"><!--pnid:AWacLycWUv5qpkOnblsIpL-->垂直绿化</span><span data-page-node-id="JVB1GoNUsEndmYH828666p" class="tag"><!--pnid:yayJnVv75V5lDFh8vIcpxG-->品质社区</span><span data-page-node-id="yQBewaL0pjVsfpTjrzX5D2" class="tag"><!--pnid:nkRbxwIq4gA7x7u1g059Hb-->A1 排版</span>
+      </div>
+      <div data-page-node-id="tJeJQZQExcrogxFYioDNWb" class="specs">
+        <div data-page-node-id="rc5UfsC33SmTPzsVIwbOii" class="spec"><em data-page-node-id="YVjoY3Pf5e45llqy74NSkM"><!--pnid:VesDC7DTc0b6qTkf5MEsTt-->SITE</em><p data-page-node-id="v3Ayf4vJw20HUsiPpaCJAt"><!--pnid:96mfvrGZxG3LFNa6quyUon-->海口美兰区江东新区起步区文君村，江东大道旁，区位与配套优势明显</p></div>
+        <div data-page-node-id="lMaD83WCkklpp9FzKh36Ip" class="spec"><em data-page-node-id="oqpTFvjqJagQokh5Sy08Vq"><!--pnid:W2zAK5qbmx0oCONkpbtylC-->STRATEGY</em><p data-page-node-id="AkEvvrVNWASgHy8lJQXb6a"><!--pnid:stbKmDFeI9hPiA0YBseaYp-->垂直绿化建筑单体 + 环形路网 + 口袋公园与屋顶绿化，构成住区绿色骨架</p></div>
+        <div data-page-node-id="bnSMSIZQEcE77fWWptX9VU" class="spec"><em data-page-node-id="aktSoLQ6b0ltyAB6JIeGyb"><!--pnid:YwzanPv8dhJY4qvJgD7nxd-->DELIVER</em><p data-page-node-id="ZotHKsQIV3CS9V2baMPtSt"><!--pnid:AV6B4wma6HPCWhotCvadBw-->方案生成、总平面、功能/道路/景观分析、建筑单体、鸟瞰与节点效果图</p></div>
+      </div>
+      <div data-page-node-id="D5MRtT6hxkLHEIHATXQDy4" class="posters">
+        <button data-page-node-id="HZ1Q574KUybc43ATC5IfJR" class="poster" data-i="0" data-lb="p3">
+          <img data-page-node-id="a62vJYXwf2fm05m2787RJZ" alt="绿屿生活居住区 A1 排版 第一版" loading="lazy" src="assets/poster/p3-a1.jpg">
+          <span data-page-node-id="3gRzyBAonybFalhpEWxOYs" class="poster-cap"><b data-page-node-id="iAEHBa9GgjyHJdLT5x3tbH"><!--pnid:oHGAfbbzimCORmHDr4Nv8c-->A1 排版 · 总平面与节点</b><i data-page-node-id="R8S86EZkwXlj4Rswx6RpJW"><!--pnid:VgY57rUUue3ZRxlI9SPkZk-->点击放大</i></span>
+        </button>
+        <button data-page-node-id="P32n8lsfFZt18bSSiAzB7m" class="poster" data-i="1" data-lb="p3">
+          <img data-page-node-id="YyeRkUa1lOy1tZDQNoOjOX" alt="绿屿生活居住区 A1 排版 第二版" loading="lazy" src="assets/poster/p3-pb.jpg">
+          <span data-page-node-id="spoxrnD8shUdI85h24Yh1o" class="poster-cap"><b data-page-node-id="IwEg7ZwwPtYQtu8Fn9PY6b"><!--pnid:ZC05LgNbvvTotu5yoHHzEd-->A1 排版 · 分析与策略</b><i data-page-node-id="JQPgzRi5sduSvg70OLsR2e"><!--pnid:QvSFp42WYbZlvqlaW5ZcA9-->点击放大</i></span>
+        </button>
+      </div>
+      <div data-page-node-id="fj4jZ47o0LfglGsUrXYlVJ" class="deck" data-deck="p3">
+        <div data-page-node-id="LimDcTtLLo3zArSjR5HIVd" class="deck-bar">
+          <h4 data-page-node-id="OKwCStomTd92gQwcmDa77f"><!--pnid:rSsSKTO45HXq2yaUBFjD2H-->完整汇报<em data-page-node-id="JvkKlQZ5qVqpgOgFSL0e4h"><!--pnid:UbB29v9OnAC5z95xiV6PaQ-->23 页</em></h4>
+          <div data-page-node-id="NHvkCyd5s9yXSUQzAvBaEY" class="deck-ctrl">
+            <button data-page-node-id="X0S63s3SvhVECGruvDavaN" aria-label="上一页" class="ibtn" data-scroll="-1">
+              <svg data-page-node-id="yjTmAYtp6waGRvzYpat1FR" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path data-page-node-id="t3kh6nunfLWfe5niMcwHFL" d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button data-page-node-id="elXFLhdHGnSNX0SPTzYuj7" aria-label="下一页" class="ibtn" data-scroll="1">
+              <svg data-page-node-id="C0Jj64SDQ1gEs4Hc9pXJng" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path data-page-node-id="8GOAlmKhi3D54MgU6usc7c" d="M9 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div data-page-node-id="D7qEcVCFNuuEN9W1QdgRIC" class="flow" data-dir="assets/deck3" data-n="23"></div>
+      </div>
+    </article>
+
+    <!--pnid:5oe39uBVzQoYFKoZ4wTsM8--><!-- PROJECT 02 -->
+    <article data-page-node-id="7eUiqitwJ4mAzlKiQBXcSD" class="work rv" id="w2">
+      <div data-page-node-id="u1TtKFg1aau5LOqTAuDckI" class="work-head">
+        <div data-page-node-id="oZIoogDG1LVOxTdrBKcRfY">
+          <div data-page-node-id="eZlVi2RNCn0oHtMOk5nx8T" class="work-kicker"><!--pnid:SW1LGLX6XHhahA5wcHhi3S-->PROJECT 03 · 社区规划</div>
+          <h3 data-page-node-id="uRs0u9o2HAEyMxmYIvzYkW"><!--pnid:fp0f6AGg04hckCzHT6fYqi-->新青年理想社区
+            <small data-page-node-id="FAtslwLGOHP8O0ZFCI6crp"><!--pnid:KxWmVApHVf2msW7S6U0m0d-->青春筑梦，共创未来社区 · 校园西苑片区更新</small>
+          </h3>
+        </div>
+        <div data-page-node-id="Jb7NicSNj72PNRwPZ5CIkg" class="work-meta"><!--pnid:nOAcxtyMLfgRyHpJivy4WN-->2025.06<br data-page-node-id="doOwHzhkvkB896h2NvUHiZ"><!--pnid:Isk4bhNaeA2N6UFqD2DjeB-->综合设计（二）<br data-page-node-id="3kXC5Cxck5Ym6U8zhcaD7T"><b data-page-node-id="iWOyvCxEYnCQa79DDKng0s"><!--pnid:So3U9Vt96WewFW90kVkZKG-->西苑片区</b></div>
+      </div>
+      <p data-page-node-id="7AHYRjGFNyuXL5eShzOvxO" class="work-desc"><!--pnid:NLmOQleJ9vWnln3e90yqe3-->针对西苑片区学生公寓<strong data-page-node-id="BL3W50IjHEjCCGb3hX8NzI"><!--pnid:hxJae1IrESLoP9OctdI9Ew-->功能单一、道路狭窄、景观不足</strong><!--pnid:lmUAaUFXjXFTvl4eByWZOo-->的现状，把 18—35 岁的新青年作为使用主体，把日常需求拆成居住、学习成长、核心创新、活力社交、休闲娱乐五个组团，用片块式布局成组成团排布，各团独立又互通。建筑按功能定层数与朝向：居住区 4 栋 11 层朝内避噪，其余 1—2 栋 4—5 层的低层组团贴近人的尺度。道路按人车混行组织，主干道 6 米、枝干道 4 米，配宅旁绿地与景观植被。</p>
+      <div data-page-node-id="BE0h3naW5dLK2rTB8yVgvT" class="work-tags">
+        <span data-page-node-id="z3XJRdjwUIZDeFVOpeM0y4" class="tag"><!--pnid:I6nfb3vNfMT0UJA2mt0REE-->功能分区</span><span data-page-node-id="0amIRi1e3JwZSrFcr57ToV" class="tag"><!--pnid:NTsTBOu4FMAEoApQCCPE3w-->片块式布局</span><span data-page-node-id="VDYN1ZQEfQfSlROzuqcTnX" class="tag"><!--pnid:saxcT2V7XbA6d2ccBYEyYh-->人车混行</span><span data-page-node-id="9qPH2Y0NOazI4t7WxYkBcX" class="tag"><!--pnid:aTAYOgjfGnrsz1SpAn5Xxh-->3D 打印模型</span>
+      </div>
+      <div data-page-node-id="XBT5wFXcioGSD4fol21STB" class="specs">
+        <div data-page-node-id="bTkQwGYJxVv1mVTjxKU0Tz" class="spec"><em data-page-node-id="HeBOdnFtBJLIj7TPRY16QR"><!--pnid:yGCgXcAvguZdN8mpuDrJIk-->PEOPLE</em><p data-page-node-id="xcwlQy8U8wz9ZXtBH4f9Vg"><!--pnid:lnAllUxIbhT7rGj3j10YQc-->在校大学生、附中艺术生与青年教师，按创业、居住、文艺、社交四类行为归纳空间需求</p></div>
+        <div data-page-node-id="nEidMllhjQWhrGrR6ERvIU" class="spec"><em data-page-node-id="cNkIvH0UYQ9M9TdOJHJhbi"><!--pnid:YhHQULu8DCIw8paYsPMKwA-->LAYOUT</em><p data-page-node-id="Qv2OwreQX6BD5QrghWHrjs"><!--pnid:3bJvePSRXLbWXs63u0jdxu-->五个功能组团 + 片块式布局，居住 8800㎡ / 学习成长 2000㎡ / 创新 2000㎡ / 社交 1600㎡ / 休闲娱乐 3200㎡</p></div>
+        <div data-page-node-id="heDuvVtDrezmwskyy9StyY" class="spec"><em data-page-node-id="rDd3sietuxsDEm6xw3OpWx"><!--pnid:EV5hOlwkzj5kuw2xxdRXEU-->MODEL</em><p data-page-node-id="pyiLYDpB55rVhe908IBc1D"><!--pnid:HuBtc4pL4lmQNC0kQmRfVP-->3D 打印社区模型，用于校核功能分区与道路走向</p></div>
+      </div>
+      <div data-page-node-id="Otbnv0kmXq2ZgqzZxbY8wB" class="posters">
+        <button data-page-node-id="4ctkiixpJs0WggGFyT8QwZ" class="poster" data-i="0" data-lb="p2">
+          <img data-page-node-id="pi7ZX9UYHCdueQFBChCgW1" alt="新青年理想社区 总平面图" loading="lazy" src="assets/deck2/21.jpg">
+          <span data-page-node-id="qF2rXtIFTMzBayT0FPE48y" class="poster-cap"><b data-page-node-id="onfNfNbjOFSjj90p9jRw2r"><!--pnid:5PDz3fUfRzYNPZ0fFMOmS6-->总平面图 · 人车混行与组团关系</b><i data-page-node-id="T4NnhXrzgWitNWl9tcRiHe"><!--pnid:yvZbNIrfA093gvhOtYY3Si-->点击放大</i></span>
+        </button>
+        <button data-page-node-id="Ww1fMtmDB3nBuBmVkALEVN" class="poster" data-i="1" data-lb="p2">
+          <img data-page-node-id="dhg6jamrNoK3QLszto6Z0D" alt="新青年理想社区 3D 打印模型" loading="lazy" src="assets/deck2/19.jpg">
+          <span data-page-node-id="XneKS3rkTtSF9rQoZHnyQ8" class="poster-cap"><b data-page-node-id="YQ4khCv2KeQNcMv6ulGx1z"><!--pnid:fZNoDn60AOoXrf0DUKlewE-->3D 打印模型 · 社区体量与功能分区</b><i data-page-node-id="t6h1gh49ivYgwKMD0E4yLW"><!--pnid:H3vUlOo4fLfLTLLTbcgLrE-->点击放大</i></span>
+        </button>
+      </div>
+      <div data-page-node-id="0d1CXIVLPChcbpFFIsTqnd" class="deck" data-deck="p2">
+        <div data-page-node-id="VoceJC7zRVQUQsbqm5ok95" class="deck-bar">
+          <h4 data-page-node-id="E5XA5ahhc0hNmGmCjhDts6"><!--pnid:RhwrsDFuYzHFDuhpBqohCt-->完整汇报<em data-page-node-id="DsvlKyfoGgJxiEo3MTnibC"><!--pnid:0PXRrHvrWWqdb5unVjeXRi-->21 页</em></h4>
+          <div data-page-node-id="KLAvIB7DL5ApcQVbO1zDg8" class="deck-ctrl">
+            <button data-page-node-id="6RU8uj4wteTCRcIek6G6Dm" aria-label="上一页" class="ibtn" data-scroll="-1">
+              <svg data-page-node-id="b1jN41j0E2fQM4M1aO1Cwz" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path data-page-node-id="4eZooNdv8Y4WlrIZK8imKO" d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button data-page-node-id="LCGXNpg2E6fQNur4fBvENf" aria-label="下一页" class="ibtn" data-scroll="1">
+              <svg data-page-node-id="ZiAFmh6s5cINbELoRWfUWa" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path data-page-node-id="64oxEzGS0FBBmU7tXhohAk" d="M9 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div data-page-node-id="XN3Gyf9HQ0oggYtXifkSyu" class="flow" data-dir="assets/deck2" data-n="21"></div>
+      </div>
+    </article>
+
+    <!--pnid:OALdVxZLmj6ciTDTlHpJc7--><!-- PROJECT 01 -->
+    <article data-page-node-id="yrp1V4jGioafZddLzdNQ9D" class="work rv" id="w1">
+      <div data-page-node-id="OLaGZE9aqSwyLRYO0D0TxC" class="work-head">
+        <div data-page-node-id="8fq2sOHEQyHkuDJThDmiox">
+          <div data-page-node-id="zKvktTWMKYUqcLNAyR6V1F" class="work-kicker"><!--pnid:aJzZakx5UO3zj4qSP92Bbp-->PROJECT 04 · 建筑设计</div>
+          <h3 data-page-node-id="5s0jV57j4VRTEWofjXGppm"><!--pnid:iOkGnJRRuCxydFNRb14Xzu-->茶馆
+            <small data-page-node-id="AZlMdaRGEAPQeNVlbFNYTO"><!--pnid:EhRM0dgIPKP1wmUCefAwXD-->校园小建筑 · 单体设计</small>
+          </h3>
+        </div>
+        <div data-page-node-id="qC64KpVisiO882dq308Mmy" class="work-meta"><!--pnid:x8GZSAvkbfUVLRYtqIlUcJ-->2024.12<br data-page-node-id="cp87Bi8Br96jFUCq3k1Vhp"><!--pnid:nuJGZLnJpaIT8jk2of9amu-->综合设计（一）<br data-page-node-id="mtBQIalom0suoa8MpgQvRQ"><b data-page-node-id="YN2faE8Z48WCekAAN6sEgR"><!--pnid:n6jHz9Ckc6RWAaCDNt1QLW-->指导老师：冯潇逸</b></div>
+      </div>
+      <p data-page-node-id="jSsgIMvZQVo30R1U3arCrO" class="work-desc"><!--pnid:KPCKJMEixGdTk2DmNjYfmU-->校园绿地里的两层茶室。首层用木饰面墙体承托，二层收进玻璃与轻钢，屋面出挑形成檐下停留的灰空间；室外钢梯把动线引到二层露台，与场地里的树和铺装发生关系。平面、立面、剖面均做到 <strong data-page-node-id="7xHPykPVBxJcRbK8SDl406"><!--pnid:4Og5oUqJfgi7bKqO3FrK1r-->1:100</strong><!--pnid:NgWgL15URLyoQHNPV4JxX8-->，总平面 <strong data-page-node-id="mAhLq1GnxN73gUdEngjwJy"><!--pnid:szCmOT9lP6InaLg7IzKZOs-->1:300</strong><!--pnid:VGCQuSDQRy98iyu6Ni6enE-->，再用手工模型校核体量与视线。</p>
+      <div data-page-node-id="jXIIZV6BDwCqaIJBbHTE93" class="work-tags">
+        <span data-page-node-id="F7LqisY2bwdmtTFR28kBeS" class="tag"><!--pnid:FKK251P3APVKSjtfqyDcav-->建筑设计</span><span data-page-node-id="g3VcljUOGMFb6dw0mVpIe2" class="tag"><!--pnid:OfatmSKdD9xUBwXeliwW66-->手工模型</span><span data-page-node-id="gNjLdwWzdY36GSLO7gALkK" class="tag"><!--pnid:9oXa4zyrJsOpRGj95brMTw-->平立剖制图</span><span data-page-node-id="ksWovjsBmGeV4C21MJJnFu" class="tag"><!--pnid:nRFFbRSRLTh3hiJypOVQTG-->场地关系</span>
+      </div>
+      <div data-page-node-id="sdI7DX6aZGnA0fgOVeOvOP" class="specs">
+        <div data-page-node-id="tR7FtNbPiNcimXKOaFaygu" class="spec"><em data-page-node-id="wBZlX4FuL0UYwH2iX95vGP"><!--pnid:igsQ2G8ShPO7k2sbWZe9Sc-->DRAWING</em><p data-page-node-id="AWk8O00MSqxhscBHXQcfWW"><!--pnid:2CbXd1EVcscSCQFxBXRTJo-->一层 / 二层平面、正立面、侧立面、剖面（1:100）与总平面（1:300）</p></div>
+        <div data-page-node-id="RTbgeDrv6cpiDjZf0JeM7Z" class="spec"><em data-page-node-id="NLdRvzN0vMbtHIi5uJc7RL"><!--pnid:1FPJkRCe5AmAAJWHAn6thJ-->MODEL</em><p data-page-node-id="b6RVREWOmlTF6U4jsTSBgo"><!--pnid:XFKnAqNWxFaPlQe2hxYYwg-->手工模型推敲体量、屋面出挑与二层露台的视线关系</p></div>
+        <div data-page-node-id="TGNMuxvqKNOD7LdFOLJ7Tu" class="spec"><em data-page-node-id="xwOPkERKl3AP8yt7F2SLNV"><!--pnid:O2nKlEIugkXeEv2rAEc8jp-->SPACE</em><p data-page-node-id="2E9tm1swcLU0eeKgIOl4zF"><!--pnid:LZ2R1u78LiKc3zDUkDy8Nc-->首层实体 + 二层通透的"重—轻"剖面关系，檐下灰空间作为停留界面</p></div>
+      </div>
+      <div data-page-node-id="yxmf82a9pxfhISD7WMzuX9" class="posters">
+        <button data-page-node-id="mMtINArPYQOZFAR5gfQsb6" class="poster" data-i="0" data-lb="p1">
+          <img data-page-node-id="NPTA2D5Sg5KDZphZbFFAqP" alt="茶馆 A1 排版" loading="lazy" src="assets/poster/p1-ps.jpg">
+          <span data-page-node-id="yEB13ytGmqvNRwDoZ2WjaR" class="poster-cap"><b data-page-node-id="cWQG9tjD9dTyLBb7lDftQp"><!--pnid:xYMpoBBLbOxlj1LJFWp3OZ-->A1 排版 · 平立剖与效果图</b><i data-page-node-id="jE9HuAM6flri6TUnowvJ1c"><!--pnid:WEYY2MNr8vl1svqL5m3yJL-->点击放大</i></span>
+        </button>
+        <div data-page-node-id="J7ZdNKsPLZfYXCin5iBO8r" class="pstack">
+          <button data-page-node-id="K25N951oeIQkQJqpCxxcLz" class="poster" data-i="2" data-lb="p1">
+            <img data-page-node-id="nNSABauR6q8mPe4eeZExai" alt="茶馆 模型图" loading="lazy" src="assets/deck1/02.jpg">
+            <span data-page-node-id="XV9UDfpzn3Ogwv9JfscwAd" class="poster-cap"><b data-page-node-id="wcI3Cl1MFRxqxjvB7mMEJ1"><!--pnid:1JZRjh8ef9BYCpYMWJ1WNf-->模型图 · 体量与场地关系</b><i data-page-node-id="qsmUU7OPrKidrRqDrL4MlW"><!--pnid:if35CxgfJEgQvQ1orO1BPr-->点击放大</i></span>
+          </button>
+          <button data-page-node-id="UT5Sl4RfeKCmsAJWB72Kr9" class="poster" data-i="4" data-lb="p1">
+            <img data-page-node-id="hDi1CcCAuVqsFEqTFvBrIy" alt="茶馆 手工模型" loading="lazy" src="assets/deck1/04.jpg">
+            <span data-page-node-id="9sZqOfNs9pvQfH64eUIwvU" class="poster-cap"><b data-page-node-id="tVuGwlTEpeolL4tjaDURFI"><!--pnid:NEBQVdeL3ZnBQo0kkNaTxD-->手工模型 · 实体推敲</b><i data-page-node-id="0u4beCtd7DKKptA53a0FEN"><!--pnid:Vf0OkvtYshd8MWK7LFTLDT-->点击放大</i></span>
+          </button>
+        </div>
+      </div>
+      <div data-page-node-id="7B5ripw8xCJi0h0iWaibbn" class="deck" data-deck="p1">
+        <div data-page-node-id="Sf3tMjPigllnQiOAQvwO8k" class="deck-bar">
+          <h4 data-page-node-id="fD5HQHx63nV9R8hAIiy3Py"><!--pnid:UH63UJk4K9YWDFpvMpcWyT-->完整汇报<em data-page-node-id="EQSXLYh7t49WkhWxXaFACf"><!--pnid:VspztwzPBWYlQEI5BSJBFb-->5 页</em></h4>
+          <div data-page-node-id="XRTXPobXckC7AXGBvAYRso" class="deck-ctrl">
+            <button data-page-node-id="A2Tj6C8WQnEH5L7yR2ISS5" aria-label="上一页" class="ibtn" data-scroll="-1">
+              <svg data-page-node-id="NpxwSqiq0MFWjLXSJ7wKkh" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path data-page-node-id="MbPoIkmKqegLw2r16oVwvG" d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button data-page-node-id="plHi13eGibirqXz4mkyMtp" aria-label="下一页" class="ibtn" data-scroll="1">
+              <svg data-page-node-id="tY7hL10H0fk8LrHGHgeLZB" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path data-page-node-id="nrmJhsceD1k85mlf7AIROE" d="M9 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div data-page-node-id="VW7w3z9P2bODx7vFjBrZTd" class="flow" data-dir="assets/deck1" data-n="5"></div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!--pnid:cyqSWM2uRkmcnqlSZ6hDz4--><!-- AI 跨界 -->
+<section data-page-node-id="yVB6YAtlnVr50H8m8GfiO3" class="section" id="ai">
+  <div data-page-node-id="3kzq2zeybbHg4h5xZa7jNi" class="container">
+    <div data-page-node-id="9D20mRNJvPuZNUbYD7uyZz" class="sec-head rv">
+      <div data-page-node-id="SQodvXulxeJPGLRkDcsZQS" class="sec-kicker"><!--pnid:UkerjV3GWzfjVhsgIkXd0c-->AI × DESIGN</div>
+      <h2 data-page-node-id="SM4ClMF5andrDO2Vyxp0RP"><!--pnid:Ao7AlKawzYyTTd216dL3Zq-->规划之外的跨界探索</h2>
+      <p data-page-node-id="zHhRtQdlc473GSkT7EL5CJ"><!--pnid:jDBt7G0mbya9SbOSLsaXAg-->四套综合设计之外，我也把 AI 工具接进了工作流：从校园文化母题的视觉转译，到在线展示页与实景三维重建。</p>
+    </div>
+
+    <article data-page-node-id="pISY8T85GrH17NZQ5z7gla" class="work rv" id="a1">
+      <div data-page-node-id="Ve9ZV9cfcdy8htV7WMwMCV" class="work-head">
+        <div data-page-node-id="Zr7udDXAQy7smt4CVNmoZ1">
+          <div data-page-node-id="GYrHCkamZ3nIYdrmIWcYjg" class="work-kicker"><!--pnid:8HQzcx0lUicbi7mImjRaaw-->AI PRACTICE 01 · 视觉形象</div>
+          <h3 data-page-node-id="qH8EJYvK3Zg36nVql8Cqba"><!--pnid:Ig88nlmiseSEVh2IM0DIFk-->校园文化数字 IP 形象
+            <small data-page-node-id="4yYXeSyaycMNirEg4Iojtt"><!--pnid:PR99dtO233klGLdNlQ3SzH-->从地名溯源、民间传说、民俗节庆到非遗，梳理文化母题并定稿主形象</small>
+          </h3>
+        </div>
+        <div data-page-node-id="QsvWjFFVeFnj1Ux1U7WtSb" class="work-meta"><!--pnid:eTnZTrAKmvqcSGt4Lbf3TQ-->2026<br data-page-node-id="yrRbp5xqTwhKRXXIXmFqzV"><!--pnid:gpV94ZzGBk3svmChbErh0W-->AI 工作流<br data-page-node-id="WXnfowsPQJFtqSaoipqG7y"><b data-page-node-id="KiP8mVPD9mejhRgoHw6ymE"><!--pnid:VRn3X7b2XAWexcat50OTTg-->数字 IP 形象</b></div>
+      </div>
+      <p data-page-node-id="DX7tlPZ1wp55RZdmOuE5v8" class="work-desc"><!--pnid:oYLxSW6sYTQd3y2wenrMap-->先从校园文化里找母题：<strong data-page-node-id="2NwjPzDSIcqR4u6SJI9npt"><!--pnid:vOeEOdN4cFN31bq5IQL6sZ-->地名溯源、民间传说、民俗节庆与非物质文化遗产</strong><!--pnid:JkakwpeFmlg8eMvfsca5sZ-->，把可视觉化的元素筛出来，再转译成一套能延展的形象系统——主形象定稿、换装系统，以及徽章、挂件、手机壳、贴纸、玩偶、帆布包、马克杯、抱枕八类衍生载体，再落回迎新与毕业季两张校园场景里。</p>
+      <div data-page-node-id="fvzkKAHFgddnDVOhJHnHmz" class="work-tags">
+        <span data-page-node-id="8xSajhIZ9290lKv7SG6XWH" class="tag"><!--pnid:ddfoGE7NkK500EGZqJPWlk-->文化母题梳理</span><span data-page-node-id="k4KOePWSfgESaX3wAh9kZv" class="tag"><!--pnid:gK5Tsvp5e9IMUA0ti3RJTB-->形象定稿</span><span data-page-node-id="lKxQWcWbiRwANMuAvrvn4e" class="tag"><!--pnid:a4CmFUSOjB7atM7nhotmy8-->换装系统</span><span data-page-node-id="VWzjfJk7VPg3PbS1xD8VXi" class="tag"><!--pnid:6FdAGeXxWe87qvOdW2e0bf-->衍生应用</span><span data-page-node-id="WEQ9c1jYZcaWVuPheZ7vpE" class="tag"><!--pnid:xV4ugl5KKBKdUrpnYdwWp6-->场景主视觉</span><span data-page-node-id="1CMXLfFlDbvfsbM7VeUww6" class="tag"><!--pnid:9EzFNx1RGOjb80ZFzgkStu-->AI 生成</span>
+      </div>
+      <div data-page-node-id="4SV7BhHwTHnRQtgNAXb8Vu" class="posters ai-posters">
+        <button data-page-node-id="i6szPcQdlhCCW1ydUyNkFL" class="poster" data-i="0" data-lb="ai">
+          <img data-page-node-id="LufhE9EtMcCLvTjZcoDMeV" alt="校园文化数字 IP 形象 主形象定稿" loading="lazy" src="assets/ai/ip.png">
+          <span data-page-node-id="20fv545kk6HXWspDsgdtPc" class="poster-cap"><b data-page-node-id="U0y7YMcUCxt21kPpEv2kP4"><!--pnid:7eoUDEUFKDhOmgViMLySF5-->主形象定稿 · 核心形象</b><i data-page-node-id="hoCtZbJnfcF9g8lqix52Jy"><!--pnid:KqddGBreGQaOF1338ofzpO-->点击放大</i></span>
+        </button>
+        <button data-page-node-id="V7mwNPX9TQRtkkcZ6OVl8f" class="poster" data-i="1" data-lb="ai">
+          <img data-page-node-id="JWXDV75zw4990lJoZir7u0" alt="校园文化数字 IP 形象 衍生应用系统" loading="lazy" src="assets/ai/apps.jpg">
+          <span data-page-node-id="PBJd8DHSj0tzymMWxet9Os" class="poster-cap"><b data-page-node-id="KFg4F00PAkl5OtPbLeAvxs"><!--pnid:RiHyA6lQ4JysNszJtwzH3K-->衍生应用 · 八类文创载体</b><i data-page-node-id="srpGQRntWAcvfIcr78Pdbv"><!--pnid:ZsI8D4QSa6GbvfiGBoRodo-->点击放大</i></span>
+        </button>
+        <button data-page-node-id="l6e16VpD7ClK6HPKsYEhEy" class="poster" data-i="2" data-lb="ai">
+          <img data-page-node-id="jZLaQGDnxPyiLwJT2dpHZ4" alt="校园文化数字 IP 形象 迎新季场景插画" loading="lazy" src="assets/ai/campus-01.jpg">
+          <span data-page-node-id="AzRa0V6qhziogzInpA7hxu" class="poster-cap"><b data-page-node-id="32cyggRUzviqUAYIQhRn2b"><!--pnid:PndhDdf1ECfZbhTTVGTBG9-->迎新季 · 校门与欢迎牌</b><i data-page-node-id="p2msRKb155IulhAoeNyRrh"><!--pnid:rzuZkl2gxlZcd3TXHorHkF-->点击放大</i></span>
+        </button>
+        <button data-page-node-id="TYkwmBpVP1yWhoOhmVBrS7" class="poster" data-i="3" data-lb="ai">
+          <img data-page-node-id="pM4WukA41Nl4vU2egc1M35" alt="校园文化数字 IP 形象 毕业季场景插画" loading="lazy" src="assets/ai/campus-02.jpg">
+          <span data-page-node-id="dEQVubanig1rUG5WDcmg2Q" class="poster-cap"><b data-page-node-id="dZcJbsdLuI2dSj82335Gxo"><!--pnid:XeJz6Ldb6HecgRCSYTTprW-->毕业季 · 抛帽与凤凰花</b><i data-page-node-id="bgsHYRTKH5ILOMBUU5R3nH"><!--pnid:yVO5nay7Oac56zre7vq3Fa-->点击放大</i></span>
+        </button>
+      </div>
+    </article>
+
+    <article data-page-node-id="zGrMCZRlPAOtD3P5x7koYf" class="work rv" id="a2">
+      <div data-page-node-id="sESUPcGp9Ozn3iW2XG6WUM" class="work-head">
+        <div data-page-node-id="PpIuFLK9EnfTkXC0zzKVmG">
+          <div data-page-node-id="9PUCPqHKoCyfFHMhEohcb3" class="work-kicker"><!--pnid:FNUxnJKJYcBLZbVKBPyZB1-->AI PRACTICE · 其他三项实践</div>
+          <h3 data-page-node-id="V4poaLWJL978LCLQtkPVF3"><!--pnid:xJx2Q4nEaJhiAKu8ALzpuJ-->展示页、三维重建与生成式试验
+            <small data-page-node-id="O9TGYdB5Ky1zRUPePNAPMp"><!--pnid:NY20SmEWxrKAsH3x346gUd-->在线网页、实景三维沙盘，以及生成式三维的并行对照</small>
+          </h3>
+        </div>
+        <div data-page-node-id="Fu3zduQBRmQSJL12QfZkcA" class="work-meta"><!--pnid:JQ4yhRiGjfIo0dO7N6vX3K-->2026<br data-page-node-id="vJpPdfzrOzq2NcKDGO27yw"><!--pnid:yqbDFgs2qoFTWSSyzvcmmE-->AI 工作流<br data-page-node-id="SxJgMoSWafJlGVwwyvDmUQ"><b data-page-node-id="XQ13Riyxj0eF16kZx3k91D"><!--pnid:hc3vZj9loQg4lTVG7JaFDL-->3 项 · 均可在线打开</b></div>
+      </div>
+      <p data-page-node-id="oU1PS4p8XKw61yA8NNKkqn" class="work-desc"><!--pnid:vp9HacR7wrgzIGvWOkHlHK-->把 AI 用到规划与文旅表达上：<strong data-page-node-id="nbCL1dBPga6RqNmokrIrKM"><!--pnid:PoyxmBrB4bO4dxrtl1gCUu-->北港岛</strong><!--pnid:63LnDeysSVOrsezUmf1noC-->的滩涂赶海旅游展示页做成可直接转发的在线网页；<strong data-page-node-id="QiFBgafls3MjfREOCz4c9k"><!--pnid:5BDEV3pFsYuvT2dqWNk1gC-->高山村</strong><!--pnid:NLUTiJ5YEepXzuINrnRuUk-->用卫星影像加公开 DEM 重建实景三维沙盘；再用<strong data-page-node-id="VtywEHG3wx7C2t4V4b4pem"><!--pnid:uN0xJHvqy3IsJtbeG2xB1s-->腾讯混元</strong><!--pnid:PMLtTOU4npTwEXF6IqwHTF-->做生成式三维，与实景重建并行对照。</p>
+      <div data-page-node-id="1dbYhLFKs1j1ap6Uu1X8Wl" class="work-tags">
+        <span data-page-node-id="rcFSoywtPYD05EW0kacIxi" class="tag"><!--pnid:IJjb5y39GUkp1zZz6pgaK1-->乡村旅游展示</span><span data-page-node-id="TMRICaPBtWjieGgKSMzkDk" class="tag"><!--pnid:63z22ZDwZ5ufhROUNL6euo-->滩涂赶海</span><span data-page-node-id="jdjGyN5Fj88oA8pYTNx5Tn" class="tag"><!--pnid:97s2wJ17KQpd8Dw4O7K3Tq-->实景三维</span><span data-page-node-id="WXvEr8GNWmtqEvCTwTS8jx" class="tag"><!--pnid:M8z65nC7MQmPAOLnjSvBso-->DEM 地形重建</span><span data-page-node-id="48biioWhAcH5RQaZWLLkX2" class="tag"><!--pnid:eIzVX1BB6lKzcneLMUZjDW-->生成式 3D</span>
+      </div>
+      <div data-page-node-id="cyufCNOn2KcTV9hVKOGkuD" class="ai-list">
+        <a data-page-node-id="QmNNh22YySq7jcIh3do3g9" class="ai-item" href="../beigang-foraging/" rel="noopener" target="_blank">
+          <div data-page-node-id="fqP2Yf6QqYYFRuien72XUy" class="ai-no"><!--pnid:AWVtOGjiLbmQi4k6uNu9Q7-->01 / 北港岛</div>
+          <h4 data-page-node-id="rfi3VSXFAWWNQbep1t29zo"><!--pnid:u98hpOhy89dc9PQOycmmUC-->滩涂赶海旅游展示页</h4>
+          <p data-page-node-id="LGnMIZ0Dfj0tagwfu9Iajo"><!--pnid:DYIcM6b0ogKNyx2ECv9RzO-->在线网页 · 餐饮 / 交通 / 活动 / 路线 / 岛史人文五大板块，以滩涂赶海为核心体验</p>
+          <span data-page-node-id="VqJA1mVygEobGEy0ONu183" class="ai-go"><!--pnid:FRmVkpprXhidMEFWEWWUAZ-->↗</span>
+        </a>
+        <a data-page-node-id="N2rDVaLGyeEAFL5hRni1ly" class="ai-item" href="../gaoshan-sandbox/" rel="noopener" target="_blank">
+          <div data-page-node-id="AmXfG1SqdZj38hJmzUsaw5" class="ai-no"><!--pnid:zM70UICNRVmqfrEdFLzXbP-->02 / 高山村</div>
+          <h4 data-page-node-id="m0YBEKohznXRB6d5MClIZ0"><!--pnid:ioqpRsWthfs04qcf6J9TNh-->实景三维数字沙盘</h4>
+          <p data-page-node-id="OEldzD6DY7zeGLflNHXkDE"><!--pnid:zcPozrOMxXCgAgcteGiQzb-->卫星影像 + 公开 DEM · 地形重建与建筑体块提取，浏览器端实时渲染</p>
+          <span data-page-node-id="ee7z99vpC20F7oJxhWDDhy" class="ai-go"><!--pnid:5JRwGZKcZXHbhGJGZaiJWG-->↗</span>
+        </a>
+        <a data-page-node-id="eS5IYKHfFOTJilFSMaa71k" class="ai-item" href="https://3d.hunyuan.tencent.com/share?shareId=66de1ef4-ea3d-4381-927b-f9485f8a6acb&amp;shareType=scene&amp;version=v2" rel="noopener" target="_blank">
+          <div data-page-node-id="eLdbLDirf5c1WQ7kZiQnGz" class="ai-no"><!--pnid:q6HyGpkiaLigWTwrd4PvJY-->03 / 腾讯混元</div>
+          <h4 data-page-node-id="bdLzUjWUjtMiPk6HMAvfww"><!--pnid:GoEM6KDpp6Cj7u61AW77YP-->3D 生成试验</h4>
+          <p data-page-node-id="rqlFC0WSJyHNIIWuJEr7el"><!--pnid:D0DTzevljfwJTS6fQ3zzeZ-->生成式三维与实景重建并行对照，比较两种技术路径的表达差异</p>
+          <span data-page-node-id="KNsMUJLAil8V8pMAaDlc7l" class="ai-go"><!--pnid:loZQBluezyeF9iYPJcv6PE-->↗</span>
+        </a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!--pnid:smaKWJ0e9upe8qpwI7lod2--><!-- CONTACT -->
+<section data-page-node-id="zaHsRaY6QLRwkSzRQSeuEL" class="section" id="contact">
+  <div data-page-node-id="IBUt3KuKXPThrCet6AlZYw" class="container">
+    <div data-page-node-id="bX6cQ2gJZ2fmqYWO1CPQ4B" class="sec-head rv">
+      <div data-page-node-id="kdtYb5sKIoWULtOeUB3M4S" class="sec-kicker"><!--pnid:pI0TkTmx1vcqCh2kRSDrfu-->CONTACT</div>
+      <h2 data-page-node-id="x9Et9wPnIH3INikclkGhIA"><!--pnid:rVJkaKn4fs1UmselQIkE0e-->想聊聊场地，或者一个方案</h2>
+      <p data-page-node-id="BKynNJicU5Szmgy8UknTi5"><!--pnid:BbOJP8iPUVulOEQH7Z61fW-->欢迎就城乡规划、乡村振兴与历史街区更新的课题交流，也接受作品集相关的问询。</p>
+    </div>
+    <div data-page-node-id="1R3pAlQLsn5SiWYncLthX9" class="contact-grid rv">
+      <div data-page-node-id="gG78Eutnbe5F6qZz68ZDnl" class="ccard"><em data-page-node-id="RCoPui4SyU4bMmGPe8c3l9"><!--pnid:meMxf1eiYn2sXIglX5QNVT-->EMAIL</em><b data-page-node-id="yQANpUaPoIRpz9iT3M9P0B"><a data-page-node-id="eRGrR3dc9pHtphWGE10lgG" href="mailto:3320164681@qq.com" style="color:inherit; text-decoration:none"><!--pnid:jER5XbaPgA2EANWN5o3Bw4-->3320164681@qq.com</a></b><span data-page-node-id="lMFV7iDsoUfIfILWHRilri"><!--pnid:igohzw8kMpPmwdryu1YLnP-->邮件回复最快</span></div>
+      <div data-page-node-id="Se2j5lkxzPUTHub7y1qkkt" class="ccard"><em data-page-node-id="ZurdaePHoEJXOP2TjPuvzE"><!--pnid:maa40iIjPdJL3OhGeK6Qou-->PHONE</em><b data-page-node-id="PtTpqouCiMJYqKhZKeAdeJ"><a data-page-node-id="wHkEODxrNELV1UuJqozDh5" href="tel:+8619389932741" style="color:inherit; text-decoration:none"><!--pnid:1PngHWenmSzRc1XOT7ZMHw-->19389932741</a></b><span data-page-node-id="h79jxaUDykcKd3dkdcPq3d"><!--pnid:I2ugJecwt80wsuhfLi88W0-->工作日 9:00 — 21:00</span></div>
+      <div data-page-node-id="w3nVF3GxvzyYcYU84OlkHW" class="ccard"><em data-page-node-id="PPXwaxQv6iB19QIauQHgWS"><!--pnid:zXJq1bQFKiHsHhUsAwWDID-->BASE</em><b data-page-node-id="rxy5j1yM9YgwoeXbpMUmp1"><!--pnid:8UeGaYbrjokd0Mw1tZqdC4-->中国 · 海南 海口</b><span data-page-node-id="8ZEft3mRTfILnVWhOWVzou"><!--pnid:oW5mfOp3xgfBakNo3adbpE-->海口经济学院</span></div>
+    </div>
+  </div>
+</section>
+
+<footer data-page-node-id="9XNDlc08yofL6QBAhQXbj1">
+  <div data-page-node-id="w2ttxijS9muEDwcm2uVbxv" class="container foot-inner">
+    <b data-page-node-id="UVoUN60Y6BBmmQqM3OtGOh"><!--pnid:UqcLNPRAZsX1AUk9ZAopAw-->曾文超 · 城乡规划</b>
+    <span data-page-node-id="y1k6NZTKr7uFy80kaEDFfx"><!--pnid:CxPI8fjBf3H7J8tqbZtqU6-->海口经济学院 · 24 城乡规划 1 班 · 中国 · 海南 海口</span>
+    <span data-page-node-id="dr6WDqZxTqKmFnsqNoMtaA"><!--pnid:E83m250cWb7SKJDPrRtGR6-->© 2026 曾文超 作品集</span>
+  </div>
+</footer>
+
+</main>
+
+<!--pnid:rNG3KXPBHtQLMw1spps53F--><!-- 灯箱 -->
+<div data-page-node-id="FYLDbwDs9A1s8q8C4vhEBr" aria-label="图片查看" aria-modal="true" class="lb" id="lb" role="dialog">
+  <button data-page-node-id="pRhjTVnpPI17d0g5g2F1vb" aria-label="关闭" class="lb-btn lb-close" id="lbClose">
+    <svg data-page-node-id="h2nSP0UBRnOziN9p2WE2Es" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24"><path data-page-node-id="QlYkeKoNJiSbzmBsw3CST7" d="M18 6L6 18M6 6l12 12"/></svg>
+  </button>
+  <button data-page-node-id="pWvXgSoYSHFpqggn18gHZQ" aria-label="上一张" class="lb-btn lb-prev" id="lbPrev">
+    <svg data-page-node-id="sa37arP1FTY98Z2msSLlkR" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path data-page-node-id="TLKtrSNcM9bIYYhzj56zWT" d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <img data-page-node-id="CcCB84zSzAHUoXUmrC73EF" alt id="lbImg" src>
+  <button data-page-node-id="6M5mJfi1F1SATFULwbC5y9" aria-label="下一张" class="lb-btn lb-next" id="lbNext">
+    <svg data-page-node-id="srtt57hdtdkMbyTZCDJvvU" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path data-page-node-id="jEPKBPgQNCRWzLLHZdO79K" d="M9 6l6 6-6 6"/></svg>
+  </button>
+  <div data-page-node-id="dHbolsGlGiHO6oenYoCb8w" class="lb-cap" id="lbCap"></div>
+</div>
+
+<script data-page-node-id="rXUWVWLglYNulm9fgMeuE0" data-pnid-children="lECoANwkHPc5Fa4HqW04Rx">
+(function(){
+  'use strict';
+  var PAD = function(n){ return (n<10?'0':'')+n; };
+
+  /* 图片清单：每个项目 = A1 成品 + 全部汇报页 */
+  var SRC = {
+    p1: {name:'茶馆 · 校园小建筑',      poster:['assets/poster/p1-ps.jpg'],  dir:'assets/deck1', n:5,  pcap:['A1 排版 · 平立剖与效果图']},
+    p2: {name:'新青年理想社区',         poster:['assets/deck2/21.jpg','assets/deck2/19.jpg'], dir:'assets/deck2', n:21, pcap:['总平面图 · 人车混行与组团关系','3D 打印模型 · 社区体量与功能分区']},
+    p3: {name:'绿屿生活居住区',         poster:['assets/poster/p3-a1.jpg','assets/poster/p3-pb.jpg'], dir:'assets/deck3', n:23, pcap:['A1 排版 · 总平面与节点','A1 排版 · 分析与策略']},
+    p4: {name:'海口骑楼改造',           poster:['assets/poster/p4-a1-1.jpg','assets/poster/p4-a1-2.jpg'], dir:'assets/deck4', n:32, pcap:['A1 排版 · 主视觉','A1 排版 · 总平面与节点']},
+    ai: {name:'校园文化数字 IP 形象',    poster:['assets/ai/ip.png','assets/ai/apps.jpg','assets/ai/campus-01.jpg','assets/ai/campus-02.jpg'], dir:'assets/ai', n:0, tag:'AI 实践', pcap:['主形象定稿 · 核心形象','衍生应用 · 八类文创载体','迎新季 · 校门与欢迎牌','毕业季 · 抛帽与凤凰花']}
+  };
+  var LISTS = {};
+  Object.keys(SRC).forEach(function(k){
+    var d = SRC[k], arr = [], ptag = d.tag || 'A1 排版';
+    d.poster.forEach(function(p,i){ arr.push({src:p, cap:d.pcap[i]||ptag, tag:ptag}); });
+    for (var i=1;i<=d.n;i++){ arr.push({src:d.dir+'/'+PAD(i)+'.jpg', cap:'汇报第 '+i+' 页', tag:'汇报 '+PAD(i)+' / '+PAD(d.n)}); }
+    LISTS[k]=arr;
+  });
+
+  /* 生成汇报横条 */
+  document.querySelectorAll('.deck').forEach(function(box){
+    var key = box.getAttribute('data-deck');
+    var flow = box.querySelector('.flow');
+    var dir = flow.getAttribute('data-dir');
+    var n = parseInt(flow.getAttribute('data-n'),10);
+    var html = '';
+    for (var i=1;i<=n;i++){
+      html += '<button class="thumb" data-lb="'+key+'" data-i="'+(SRC[key].poster.length+i-1)+'">'
+            +   '<img loading="lazy" src="'+dir+'/'+PAD(i)+'.jpg" alt="'+SRC[key].name+' 汇报第 '+i+' 页">'
+            +   '<em>'+PAD(i)+'</em>'
+            + '</button>';
+    }
+    flow.innerHTML = html;
+    box.querySelectorAll('[data-scroll]').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        flow.scrollBy({left: parseInt(btn.getAttribute('data-scroll'),10) * (flow.clientWidth * .8), behavior:'smooth'});
+      });
+    });
+  });
+
+  /* 灯箱 */
+  var lb = document.getElementById('lb'),
+      lbImg = document.getElementById('lbImg'),
+      lbCap = document.getElementById('lbCap'),
+      lbPrev = document.getElementById('lbPrev'),
+      lbNext = document.getElementById('lbNext'),
+      cur = null, idx = 0;
+
+  function show(list, i){
+    cur = list; idx = (i + list.length) % list.length;
+    var it = list[idx];
+    lbImg.src = it.src;
+    lbImg.alt = it.cap;
+    lbCap.innerHTML = '<em>'+it.tag+'</em>'+it.cap;
+    var multi = list.length > 1;
+    lbPrev.hidden = !multi; lbNext.hidden = !multi;
+    lb.classList.add('on');
+    document.body.style.overflow='hidden';
+  }
+  function close(){
+    lb.classList.remove('on');
+    lbImg.removeAttribute('src');
+    document.body.style.overflow='';
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target.closest('[data-lb]');
+    if (!t) return;
+    e.preventDefault();
+    show(LISTS[t.getAttribute('data-lb')], parseInt(t.getAttribute('data-i'),10)||0);
+  });
+  lbPrev.addEventListener('click', function(e){ e.stopPropagation(); show(cur, idx-1); });
+  lbNext.addEventListener('click', function(e){ e.stopPropagation(); show(cur, idx+1); });
+  document.getElementById('lbClose').addEventListener('click', close);
+  lb.addEventListener('click', function(e){ if (e.target === lb) close(); });
+  document.addEventListener('keydown', function(e){
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(cur, idx-1);
+    else if (e.key === 'ArrowRight') show(cur, idx+1);
+  });
+
+  /* 滚动显现 + 能力条 */
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv,.bar').forEach(function(el){ io.observe(el); });
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger'),
+      links = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true':'false');
+  });
+  links.addEventListener('click', function(e){
+    if (e.target.tagName === 'A'){ links.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* 导航高亮 */
+  var secs = ['about','resume','works','ai','contact'].map(function(id){ return document.getElementById(id); });
+  var navA = {}; 
+  document.querySelectorAll('.nav-links a').forEach(function(a){ navA[a.getAttribute('href').slice(1)] = a; });
+  var so = new IntersectionObserver(function(es){
+    es.forEach(function(en){
+      if (en.isIntersecting){
+        Object.keys(navA).forEach(function(k){ navA[k].classList.remove('on'); });
+        if (navA[en.target.id]) navA[en.target.id].classList.add('on');
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){ if(s) so.observe(s); });
+})();
+</script>
+</body>
+</html>

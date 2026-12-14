@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html data-page-node-id="J5mcwTmA1lRDoCyoSGh0c0" lang="zh-CN">
+<head data-page-node-id="VdoNGG65jDvYG6Cn4JR6R2">
+<meta data-page-node-id="iii4YjU5p9t6W6op9NvF07" charset="UTF-8">
+<meta data-page-node-id="G2vr177hJWVVMPvtFAfPcY" content="width=device-width, initial-scale=1.0" name="viewport">
+<title data-page-node-id="YCvByG5tkQGlA6NFeABhaE" data-pnid-children="3xXh2rNVEGMT2WyV0Vdm2z">曾文超 · 城乡规划作品集 | 介绍视频 + 在线作品集</title>
+<meta data-page-node-id="G0GoKQM0yD4vr7mgXQXHR6" content="四套综合设计，从校园茶馆到历史街区，以及 AI 与规划的跨界探索。2 分钟介绍视频 + 在线作品集。" name="description">
+<style data-page-node-id="LSVQEH7CwaFBhO7TBK0hdG" data-pnid-children="yHqrUq6QQgpKIDxjnVjpNu">
+  :root{
+    --bg:#0a0f14; --bg-soft:#0d141c; --bg-card:#111a24;
+    --line:rgba(140,180,210,.14); --line-strong:rgba(140,180,210,.28);
+    --ink:#e4edf5; --ink-dim:#9db0c2; --ink-faint:#6b8096;
+    --ice:#6fd3ff; --ice-deep:#2f9ad1; --amber:#e8b25a;
+    --serif:"Source Han Serif SC","Noto Serif SC","Songti SC","STSong","SimSun",Georgia,serif;
+    --sans:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Source Han Sans SC","Noto Sans SC",system-ui,sans-serif;
+    --mono:ui-monospace,Consolas,"Courier New",monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);
+    line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+
+  /* 冰蓝光晕 + 网格 */
+  .halo{position:fixed;inset:0;pointer-events:none;z-index:0;}
+  .halo::before{content:"";position:absolute;top:-24vw;right:-14vw;width:72vw;height:72vw;
+    background:radial-gradient(circle,rgba(47,154,209,.20),rgba(47,154,209,0) 66%);}
+  .halo::after{content:"";position:absolute;bottom:-30vw;left:-18vw;width:66vw;height:66vw;
+    background:radial-gradient(circle,rgba(111,211,255,.10),rgba(111,211,255,0) 68%);}
+  .grid{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;}
+  .grid i{position:absolute;top:0;bottom:0;width:1px;background:var(--line);}
+
+  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 40px;}
+
+  nav{display:flex;justify-content:space-between;align-items:center;gap:20px;
+    padding:26px 0;border-bottom:1px solid var(--line);}
+  nav .brand{display:flex;align-items:center;gap:11px;font-size:16px;font-weight:600;letter-spacing:.02em;}
+  nav .dot{width:7px;height:7px;border-radius:50%;background:var(--ice);
+    box-shadow:0 0 12px var(--ice);}
+  nav .tag{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--ink-faint);
+    text-transform:uppercase;}
+
+  .hero{padding:76px 0 46px;}
+  .hero .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.28em;color:var(--ice);
+    text-transform:uppercase;margin-bottom:26px;}
+  .hero h1{font-family:var(--serif);font-weight:400;
+    font-size:clamp(34px,5.6vw,72px);line-height:1.24;letter-spacing:.01em;}
+  .hero h1 em{font-style:normal;color:var(--ice);}
+  /* 窄屏专用断行：避免「从一间茶馆到一片历史街区。」掉出孤字 */
+  .mbr{display:none;}
+  @media(max-width:760px){ .mbr{display:inline;} }
+  .hero .lead{margin-top:26px;max-width:660px;font-size:16px;color:var(--ink-dim);}
+  .hero .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;}
+  .hero .facts span{font-family:var(--mono);font-size:12px;color:var(--ink-dim);
+    border:1px solid var(--line-strong);border-radius:100px;padding:5px 15px;}
+
+  /* 视频 */
+  .video-sec{padding:16px 0 8px;}
+  .v-label{display:flex;align-items:center;gap:11px;font-family:var(--mono);font-size:11px;
+    letter-spacing:.24em;color:var(--ink-faint);text-transform:uppercase;margin-bottom:14px;}
+  .v-label .dot{width:6px;height:6px;border-radius:50%;background:var(--ice);}
+  .v-frame{border:1px solid var(--line-strong);background:#000;border-radius:3px;
+    overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.6);}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#000;}
+  .v-cap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    font-family:var(--mono);font-size:11.5px;color:var(--ink-faint);
+    padding:12px 2px;border-bottom:1px solid var(--line);}
+
+  /* 卡片 */
+  .links{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:44px 0 26px;}
+  a.card{display:block;text-decoration:none;color:inherit;background:var(--bg-card);
+    border:1px solid var(--line);border-radius:3px;padding:28px 28px 24px;position:relative;
+    transition:border-color .18s,background .18s,transform .18s;}
+  a.card:hover{border-color:var(--ice);background:#152030;transform:translateY(-2px);}
+  a.card:hover .arr{color:var(--ice);}
+  a.card .no{font-family:var(--mono);font-size:13px;letter-spacing:.1em;color:var(--ice);}
+  a.card .t{font-family:var(--serif);font-size:26px;margin-top:12px;line-height:1.35;}
+  a.card .s{font-size:13.5px;color:var(--ink-dim);margin-top:10px;}
+  a.card .arr{position:absolute;right:26px;bottom:22px;font-size:20px;color:var(--ink-faint);
+    transition:color .18s;}
+  a.card .flag{display:inline-block;font-family:var(--mono);font-size:11px;color:var(--amber);
+    border:1px solid rgba(232,178,90,.4);border-radius:3px;padding:2px 8px;margin-top:14px;}
+
+  /* 信息条 */
+  .strip{display:grid;grid-template-columns:repeat(4,1fr);
+    border-top:1px solid var(--line);margin-top:14px;}
+  .strip div{padding:22px 4px 22px 0;}
+  .strip .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;color:var(--ink-faint);
+    text-transform:uppercase;}
+  .strip .v{font-family:var(--serif);font-size:20px;margin-top:8px;}
+
+  footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    border-top:1px solid var(--line);margin-top:52px;padding:24px 0 44px;
+    font-family:var(--mono);font-size:11.5px;color:var(--ink-faint);}
+
+  @media(max-width:760px){
+    .wrap{padding:0 22px;}
+    .links{grid-template-columns:1fr;}
+    .strip{grid-template-columns:1fr 1fr;}
+    nav .tag{display:none;}
+    .hero{padding:52px 0 34px;}
+  }
+</style>
+</head>
+<body data-page-node-id="gAm3AtuMcH9mt5qh1qi5wS">
+<div data-page-node-id="aC9ikCbK6r8l8dDzRJUPw5" class="halo"></div>
+<div data-page-node-id="VadXQ46RI6OK1GuN6nDI9Z" class="grid" id="grid"></div>
+
+<div data-page-node-id="qWrN4YN6EzrC2JGU0iOdXI" class="wrap">
+  <nav data-page-node-id="DHAScw62Tmf0vdwTGevfMi">
+    <span data-page-node-id="tsWiYj4SGUxBhRtEaPvgNC" class="brand"><span data-page-node-id="4ihpTHtQAVtMyzwylLTDE4" class="dot"></span><!--pnid:heczm4gqB2qgy49oh8qoSr-->曾文超 · 城乡规划</span>
+    <span data-page-node-id="P6C9WgjmzQvKynpMnicmmU" class="tag"><!--pnid:Zvw5dkjBREtyrEMI64v2o1-->Portfolio &amp; Video · 2024—2026</span>
+  </nav>
+
+  <section data-page-node-id="HO7RTRBpUkHNgxtbc1imoW" class="hero">
+    <div data-page-node-id="kLOkFOvmlNn0qK4sPuJ358" class="kicker"><!--pnid:zKUhq8JhzpvBDM5svJ7Vyy-->Intro Video · 02:02</div>
+    <h1 data-page-node-id="t5r0oBTtu3NCX6YZ7jNyxX"><!--pnid:3RIblajyScav7BqOHpQt2P-->四套综合设计，<br data-page-node-id="k1oVlKm4JOi4ebYplOn8xT"><!--pnid:YSXiYMWjBZczWVgTB1Q13E-->从<em data-page-node-id="vbcAwduQM9NbkriwGLhghQ"><!--pnid:X9FkrTn1U4rSWIMe3cPvSM-->一间茶馆</em><span data-page-node-id="bIySGEn38uvKjrXJT4DoVI" class="mbr"><br data-page-node-id="J0NfToAyuYviWCMC8nigb0"></span><!--pnid:IO1tPwU2C4hlUMEZ28RxJJ-->到<em data-page-node-id="pyUdWfm9wXLOd8wWvXg2wY"><!--pnid:yHRSxIVCf7FwIv1ebgNDly-->一片历史街区</em><!--pnid:kN9qVfnRyUjiAXlWfBVCKi-->。</h1>
+    <p data-page-node-id="m8OCDU3K9yhBUXjcnLvs93" class="lead"><!--pnid:CJplillWwPdFI5YlOPSjBm-->先看 2 分钟介绍视频，再进入完整作品集：海口骑楼街区焕新、江东新区绿屿生活居住区、西苑新青年理想社区、校园小建筑茶馆，以及校园数字 IP 形象、北港岛旅游展示页、高山村实景三维沙盘与混元 3D 试验。</p>
+    <div data-page-node-id="FZY8xvtHyqiP0XX3UmKOvd" class="facts">
+      <span data-page-node-id="zOKBoVMkuilYhUzBeO6Pyi"><!--pnid:WS88xK88PHOf6et61tratc-->场地调研</span><span data-page-node-id="0wA1iU6Js8cnCqnyGUpDJr"><!--pnid:TqKNRBkTjO8IpGyi9mCr7u-->方案推演</span><span data-page-node-id="c7Q4nE3F1m3K6E0gDgTfNi"><!--pnid:mpFc1Q1uwXrRSo4nxCvBHo-->图纸表达</span><span data-page-node-id="m8pi3DlUDOEWCDB2seBrir"><!--pnid:45XbbtqpSX1KGyWKTyzMr5-->滨水与乡村更新</span>
+    </div>
+  </section>
+
+  <section data-page-node-id="tGu8WlI60SIcEIAVsI2u5x" class="video-sec">
+    <div data-page-node-id="ktbVpCPcscGXdftqeezAIH" class="v-label"><span data-page-node-id="vlaOVOUbLFfZCMk4loVHCa" class="dot"></span><!--pnid:bYaybAhORT48PhTz3usuTD-->Intro Video · 02:02</div>
+    <div data-page-node-id="te5XcOZe4VTxHlIJ6TzOGN" class="v-frame">
+      <video data-page-node-id="kvDtjEgOjEmQVJ20RbnUjq" controls playsinline poster="poster.jpg" preload="metadata" webkit-playsinline>
+        <source data-page-node-id="ThrMuzaeL3g3sQA754eb2o" src="video.mp4" type="video/mp4"><!--pnid:v492X0uOx2vbXBgzmFuRjZ-->
+        您的浏览器不支持视频播放，请升级后重试。
+      </video>
+    </div>
+    <div data-page-node-id="qJHdAO1eQf8Jmg49B3UiKT" class="v-cap">
+      <span data-page-node-id="5kJ5Y6ShOSQYjndiPcRi3r"><!--pnid:yJvsj4qhyKYKcZoqgUYvLY-->作品集介绍视频 · 1920×1080 · 男声解说 · 中文字幕烧录</span>
+      <span data-page-node-id="SmK3E3CAigSgU3LaayaPLB"><!--pnid:HM8DT0iBKwSMaqz9PAPvWV-->LEN 02:02 / H.264</span>
+    </div>
+  </section>
+
+  <section data-page-node-id="LWv3DOTIwJN7jCW7P937rL" class="links">
+    <a data-page-node-id="dN7M8gI8oJZ3zM4v3Zb4ow" class="card" href="../portfolio/" rel="noopener" target="_blank">
+      <div data-page-node-id="vwgXgYd7T1KP8bkHXQdSFj" class="no"><!--pnid:SbpKyrrHHsTwZkc9niTrgK-->01 / PORTFOLIO</div>
+      <div data-page-node-id="yqlAfHrieNmYixoI5rTwPv" class="t"><!--pnid:emLpe3hcAkqwD3KhKfsIj4-->进入在线作品集</div>
+      <div data-page-node-id="o4nsVhvZaXdRLupnkOVBa4" class="s"><!--pnid:fdwBSUyPrehWc7uoQEMF8H-->四套综合设计完整图纸与汇报页序（81 页）· 建议横屏或电脑浏览</div>
+      <span data-page-node-id="ZtH6BbmljGGGs7uNIi4klz" class="arr"><!--pnid:TC4msNixVpxxXVLqztf6XZ-->→</span>
+    </a>
+    <a data-page-node-id="FyT4wR31rHlIKRptDGdpP8" class="card" href="#top" onclick="document.querySelector('video').play();return false;">
+      <div data-page-node-id="zXLCjufnacTjaYS87vSaNU" class="no"><!--pnid:iEoPiIlZlUArahyrEHgjG5-->02 / VIDEO</div>
+      <div data-page-node-id="2DoV21WbJsGzk8ANNSsbDH" class="t"><!--pnid:serAvwpkv9PToZHEHqAYrY-->播放介绍视频</div>
+      <div data-page-node-id="zOObBJ9j9WApgibDkq9Qft" class="s"><!--pnid:7EZri62SgasC8chPbXRQpU-->目的 · 作品展示 · 成果效果，三段式 2 分钟，男声解说 + 中文字幕</div>
+      <span data-page-node-id="qCfiKw6Rc5bvf8RLKs7Yhq" class="arr"><!--pnid:1ayjylylafYdWtSDuoNAvm-->▶</span>
+    </a>
+  </section>
+
+  <section data-page-node-id="mLhF2siv1qOhid7SxukmEv" class="strip">
+    <div data-page-node-id="kC0Y3Lw4ijODRd01ANVKaY"><div data-page-node-id="KkT8zKNiqUkeNFeDoVXE8R" class="k"><!--pnid:2vBX4sFCUJqYW9tg90cWkh-->专业</div><div data-page-node-id="zNyUulS3e3PSaySBE76Ktc" class="v"><!--pnid:L6NvO5DaGQvl0D9i9Ihx9b-->城乡规划</div></div>
+    <div data-page-node-id="2isCUM2wy9xkmAdG2DPgyV"><div data-page-node-id="c1voWR5crYebDwC9zpKaSV" class="k"><!--pnid:QWiBiWIOQcOGgeduiqamOa-->院校</div><div data-page-node-id="jXqmYbvtnKTMcfAATNfMKL" class="v"><!--pnid:y46iM50HgguvsVZ0Nnsvjo-->海口经济学院</div></div>
+    <div data-page-node-id="5p4JNz89aoSFuywOpd8NAt"><div data-page-node-id="R7QpuxfAlyxmtylhUCNi4L" class="k"><!--pnid:rbbKsBUmIWkuVFKOtOMpB3-->作品</div><div data-page-node-id="EAO9yxBACZFMGybZTrbcwV" class="v"><!--pnid:9lyYnx20TFLuFYZ5bBC8QP-->04 套 + 4 项</div></div>
+    <div data-page-node-id="HJFE8ijM5QrGwu1y4FyQh1"><div data-page-node-id="kTx3lttf45K7uDc1b3ii29" class="k"><!--pnid:F48E9D78hoZ6CjOuZ0Ljrd-->年份</div><div data-page-node-id="yqgiBcZ24utIbD6z71OVPY" class="v"><!--pnid:h4CAFq8xqJHhWAHCV9YERl-->2024—2026</div></div>
+  </section>
+
+  <footer data-page-node-id="YSzQAke0JWj99icqJcIcGD">
+    <span data-page-node-id="EmL8wlE0I9lPMa9XiHPaLZ"><!--pnid:k8BlAi04XX5VeK0m2yXosA-->URBAN &amp; RURAL PLANNING PORTFOLIO</span>
+    <span data-page-node-id="6rVpjqHLam5jYxHVhb4XK3"><!--pnid:e1J8o1ozRGhRiq77xCXxaO-->中国 · 海南 海口</span>
+  </footer>
+</div>
+
+<script data-page-node-id="6FrBTM2jiSeJuO77qjLD13" data-pnid-children="S50jdyjub1MSJEBsDv0cTP">
+  (function(){
+    var g=document.getElementById('grid');
+    for(var i=1;i<12;i++){
+      var el=document.createElement('i');
+      el.style.left=(i*100/12)+'%';
+      g.appendChild(el);
+    }
+  })();
+</script>
+</body>
+</html>

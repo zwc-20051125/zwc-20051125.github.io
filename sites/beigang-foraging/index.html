@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html data-page-node-id="MIlftli3QQinSQBQ3Gd8QC" lang="zh-CN">
+<head data-page-node-id="Z9fykFMeCItWHx3UaimlcO">
+<meta data-page-node-id="pBXuA93YFDEObQPNnMrJ0h" charset="UTF-8">
+<meta data-page-node-id="NTAuRr8fR2tld8x8Vjdmp9" content="width=device-width, initial-scale=1.0" name="viewport">
+<title data-page-node-id="eBx5sFBkuHdFu4rjhZNlrC" data-pnid-children="i4wqBWn5nLxMdGFRHLVibC">北港岛滩涂赶海 · 海口最野的寻宝体验</title>
+<style data-page-node-id="Lqn8JyfhVFhDAK3wBxfB41" data-pnid-children="XUPKuFL82BHFO7yynEA6vD">
+  :root{
+    --ocean:#0e7490; --ocean-deep:#155e75; --ocean-light:#e0f2fe;
+    --sand:#fdf6ec; --coral:#f97316; --ink:#1e293b; --muted:#64748b;
+    --card:#ffffff; --radius:18px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;color:var(--ink);background:var(--sand);line-height:1.75;}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px;}
+
+  /* ---------- NAV ---------- */
+  nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(14,116,144,.12);}
+  .nav-inner{max-width:1100px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+  .logo{font-weight:800;font-size:20px;color:var(--ocean-deep);letter-spacing:1px;}
+  .logo span{color:var(--coral);}
+  .nav-links{display:flex;gap:6px;flex-wrap:wrap;}
+  .nav-links a{text-decoration:none;color:var(--muted);font-size:14px;padding:6px 14px;border-radius:999px;transition:.2s;}
+  .nav-links a:hover{background:var(--ocean-light);color:var(--ocean-deep);}
+
+  /* ---------- HERO ---------- */
+  header{min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;
+    background:linear-gradient(180deg,#155e75 0%,#0891b2 40%,#67e8f9 78%,#fde68a 100%);
+    color:#fff;position:relative;overflow:hidden;}
+  .wave{position:absolute;bottom:-2px;left:0;width:100%;line-height:0;}
+  .hero-content{position:relative;z-index:2;padding:80px 24px 150px;}
+  .hero-tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);padding:6px 18px;border-radius:999px;font-size:14px;letter-spacing:2px;margin-bottom:24px;}
+  h1{font-size:clamp(40px,7vw,76px);letter-spacing:6px;text-shadow:0 4px 24px rgba(0,0,0,.3);}
+  .hero-sub{font-size:clamp(16px,2.4vw,22px);margin-top:14px;opacity:.95;letter-spacing:2px;}
+  .hero-points{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px;}
+  .hero-points div{background:rgba(255,255,255,.16);backdrop-filter:blur(4px);padding:10px 22px;border-radius:12px;font-size:14px;}
+  .hero-cta{margin-top:40px;display:inline-block;background:#fff;color:var(--ocean-deep);font-weight:700;padding:14px 44px;border-radius:999px;text-decoration:none;font-size:16px;box-shadow:0 8px 24px rgba(0,0,0,.18);transition:.2s;}
+  .hero-cta:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.25);}
+
+  /* ---------- SECTION BASE ---------- */
+  section{padding:90px 0;}
+  .sec-tag{color:var(--coral);font-weight:700;letter-spacing:4px;font-size:14px;}
+  h2{font-size:clamp(28px,4vw,40px);margin:8px 0 18px;color:var(--ocean-deep);}
+  .sec-desc{color:var(--muted);max-width:760px;margin-bottom:48px;}
+
+  /* ---------- WHY (特色) ---------- */
+  #why{background:linear-gradient(180deg,#fff 0%,var(--sand) 100%);}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;}
+  .why-card{background:var(--card);border-radius:var(--radius);padding:30px 26px;box-shadow:0 4px 18px rgba(14,116,144,.08);text-align:center;border-bottom:4px solid var(--coral);}
+  .why-card .emoji{font-size:40px;}
+  .why-card h3{margin:12px 0 8px;font-size:18px;}
+  .why-card p{font-size:14px;color:var(--muted);}
+
+  /* ---------- STEPS 赶海四步 ---------- */
+  #howto{background:var(--ocean-deep);color:#fff;}
+  #howto h2{color:#fff;}
+  #howto .sec-desc{color:#a5f3fc;}
+  .steps-vert{display:grid;gap:18px;}
+  .step-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:var(--radius);padding:26px 28px;display:flex;gap:22px;align-items:flex-start;transition:.2s;}
+  .step-card:hover{background:rgba(255,255,255,.14);transform:translateX(6px);}
+  .step-num{flex:0 0 52px;height:52px;border-radius:16px;background:#fbbf24;color:#78350f;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;}
+  .step-card h3{font-size:19px;margin-bottom:6px;}
+  .step-card p{font-size:14.5px;color:#cfe9f5;}
+  .step-card b{color:#fde68a;}
+
+  /* ---------- 图鉴 ---------- */
+  #catch{background:var(--sand);}
+  .catch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;}
+  .catch-card{background:var(--card);border-radius:var(--radius);padding:26px;text-align:center;box-shadow:0 4px 16px rgba(14,116,144,.10);transition:.2s;border-top:4px solid var(--ocean);}
+  .catch-card:hover{transform:translateY(-5px);}
+  .catch-card .emoji{font-size:46px;}
+  .catch-card h4{margin:12px 0 8px;font-size:17px;color:var(--ocean-deep);}
+  .catch-card p{font-size:13.5px;color:var(--muted);}
+  .catch-card .skill{display:inline-block;margin-top:10px;background:var(--ocean-light);color:var(--ocean-deep);font-size:12.5px;font-weight:600;padding:5px 14px;border-radius:999px;}
+
+  /* ---------- 装备 ---------- */
+  #gear{background:#fff;}
+  .gear-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;}
+  .gear-box{border-radius:var(--radius);padding:28px;box-shadow:0 4px 18px rgba(14,116,144,.08);}
+  .gear-box h3{font-size:19px;margin-bottom:14px;}
+  .gear-box ul{list-style:none;}
+  .gear-box li{padding:9px 0;border-bottom:1px dashed #e2e8f0;font-size:14.5px;display:flex;justify-content:space-between;gap:12px;}
+  .gear-box li:last-child{border-bottom:none;}
+  .gear-box .price{color:var(--coral);font-weight:700;white-space:nowrap;}
+  .g-a{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:1px solid #fed7aa;}
+  .g-b{background:linear-gradient(135deg,#ecfeff,#e0f2fe);border:1px solid #bae6fd;}
+  .gear-note{margin-top:24px;background:var(--sand);border-left:5px solid var(--coral);border-radius:12px;padding:16px 20px;font-size:14.5px;}
+
+  /* ---------- 安全 ---------- */
+  #safety{background:linear-gradient(180deg,var(--sand),#fef3e2);}
+  .safe-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;}
+  .safe{background:var(--card);border-radius:14px;padding:22px;box-shadow:0 3px 12px rgba(14,116,144,.08);font-size:14.5px;}
+  .safe b{display:block;color:var(--ocean-deep);margin-bottom:6px;font-size:15.5px;}
+  .safe.warn{background:#fff1f2;border:1px solid #fecdd3;}
+  .safe.warn b{color:#e11d48;}
+  .eco{margin-top:26px;background:var(--ocean-light);border-radius:14px;padding:20px 24px;font-size:14.5px;color:var(--ocean-deep);}
+
+  /* ---------- 行程 ---------- */
+  #plan{background:var(--ocean-deep);color:#fff;}
+  #plan h2{color:#fff;}
+  #plan .sec-desc{color:#a5f3fc;}
+  .plan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;}
+  .plan-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:var(--radius);padding:28px;transition:.2s;}
+  .plan-card:hover{background:rgba(255,255,255,.14);transform:translateY(-4px);}
+  .plan-card h3{font-size:20px;color:#fbbf24;margin-bottom:4px;}
+  .plan-card .sub{font-size:13px;color:#a5f3fc;margin-bottom:16px;}
+  .plan-card ol{margin-left:20px;font-size:14.5px;color:#e0f2fe;}
+  .plan-card li{margin-bottom:9px;}
+
+  /* ---------- 信息 ---------- */
+  #info{background:linear-gradient(180deg,#fff,#ecfeff);}
+  .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;}
+  .info-card{background:var(--card);border-radius:14px;padding:24px;box-shadow:0 3px 12px rgba(14,116,144,.08);font-size:14.5px;}
+  .info-card b{display:block;color:var(--ocean-deep);margin-bottom:8px;font-size:15.5px;}
+  .info-card p{color:var(--muted);}
+  .info-card p b{display:inline;color:var(--ink);font-size:14.5px;}
+  .story{margin-top:30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+  .story-card{background:var(--card);border-radius:var(--radius);padding:26px;box-shadow:0 4px 16px rgba(14,116,144,.08);border-top:4px solid var(--ocean);}
+  .story-card h4{color:var(--ocean-deep);font-size:16.5px;margin-bottom:8px;}
+  .story-card p{font-size:14px;color:var(--muted);}
+
+  footer{background:var(--ocean-deep);color:#a5f3fc;text-align:center;padding:44px 24px;font-size:14px;}
+  footer .flogo{color:#fff;font-size:22px;font-weight:800;letter-spacing:1px;margin-bottom:8px;}
+  footer span{color:#fbbf24;}
+  footer p{margin-bottom:4px;}
+
+  .reveal{opacity:0;transform:translateY(30px);transition:.7s ease;}
+  .reveal.on{opacity:1;transform:none;}
+
+  @media (max-width:640px){
+    .step-card{flex-direction:column;gap:12px;}
+    section{padding:64px 0;}
+  }
+</style>
+</head>
+<body data-page-node-id="OeT4E4OUJ0HYnTku4tTTx7">
+
+<nav data-page-node-id="3ve7KyazeCRQJo0ywX5rtj">
+  <div data-page-node-id="zwfhmZxCBweSBpl0UBC5c1" class="nav-inner">
+    <div data-page-node-id="gTJCdQoIwvh48IjzxtyKcs" class="logo"><!--pnid:YevkftGOQ0LmVAt4cjt4NI-->北港岛<span data-page-node-id="8NblQWjWdky0mVE1I49nk8"><!--pnid:vAuJAA7I9Twynr0AalaRHK-->·</span><!--pnid:ZEuic5WLWWtsmym5EUI0Ko-->赶海</div>
+    <div data-page-node-id="gtquP0wBuqVdTZMjbxGvvC" class="nav-links">
+      <a data-page-node-id="m4ad35B8NIu29PQAByn82n" href="#why"><!--pnid:gObyHWRrmJb7wEeQ7FBM00-->为什么来</a>
+      <a data-page-node-id="qj5qbbf8Tf1f6QcXEi8NVI" href="#howto"><!--pnid:KmtrWJoMxR6ieYYiB8jPYC-->赶海四步</a>
+      <a data-page-node-id="Om6kNoVsl1J4kxfjlkF2mg" href="#catch"><!--pnid:HWRJw7E4aYUFyMVHlQXaZT-->收获图鉴</a>
+      <a data-page-node-id="hKQJoG0NYfQn7VrwJZTmtC" href="#gear"><!--pnid:z7dYOvRh2hnGTxWBzZ9vmi-->装备租赁</a>
+      <a data-page-node-id="dQqMOFgRs8Bcptj8Q77DFw" href="#safety"><!--pnid:oaSoa2XmXAuWYJdEyjNT94-->安全生态</a>
+      <a data-page-node-id="EMfb4I0QFAmc7tPepj09G8" href="#plan"><!--pnid:k2Q3v7bJ7knJdNXB0b4maW-->赶海行程</a>
+      <a data-page-node-id="0JWthbm4orNzmhGOcOOHKR" href="#info"><!--pnid:CnKlwRUcspsqncf4BwNp4n-->实用信息</a>
+    </div>
+  </div>
+</nav>
+
+<!--pnid:XVrB4tnuX88Zm32yNxHulo--><!-- ================= HERO ================= -->
+<header data-page-node-id="N3QgKBtFl1m0ItrAi2FLxI">
+  <div data-page-node-id="NNbfy7TtFwM1mlORaAp8qa" class="hero-content">
+    <div data-page-node-id="WNI156Q2QSNINH3VqTyzWg" class="hero-tag"><!--pnid:7maIdoQMpGQhpanDfFm8nu-->海口 · 演丰镇 · 北港岛 · 全域免门票</div>
+    <h1 data-page-node-id="OwqpJ21B8LQUsBvikCC6dC"><!--pnid:rrWOlE8mLLuBocD1XbOKOz-->滩涂赶海，来北港岛</h1>
+    <p data-page-node-id="CjSFmYAfArbdFJezzWV5C8" class="hero-sub"><!--pnid:bBrhczeu9yM9jIYVRovAyI-->潮水退去的那一刻，整片大海都是你的寻宝场</p>
+    <div data-page-node-id="WR6dYOccUxrJSqotUcsZxr" class="hero-points">
+      <div data-page-node-id="kmrOv5ex34BWmRiYvSSb20"><!--pnid:7QjTgr7It4kncZN19AH2SW-->🦀 海货最丰富的天然滩涂</div>
+      <div data-page-node-id="VjY6JbMgcpJZmCffDgQsAP"><!--pnid:9P75Mzl5NcnrRVK2x5RQ75-->👟 工具现场可租 零门槛</div>
+      <div data-page-node-id="Www9TTAhASE9C6wIYCgYd3"><!--pnid:1foj5rqhnHRlvjkMSJ5oST-->🎫 上岛赶海全免费</div>
+      <div data-page-node-id="lh2Ws8sWu2FQxf7olpt1VT"><!--pnid:Yke3FRXlmEF1BHfBukpyiY-->👨‍👩‍👧 亲子情侣都上头</div>
+    </div>
+    <a data-page-node-id="a0qPlwbIuKGsRAZO3RMSNT" class="hero-cta" href="#howto"><!--pnid:P2PDFo1NoMge86SP0mPftD-->赶海怎么玩 ↓</a>
+  </div>
+  <div data-page-node-id="xzAf7KIAXpbYBldNCiasOo" class="wave">
+    <svg data-page-node-id="XcXuq19qWWJR3fPscqYHIH" preserveAspectRatio="none" viewBox="0 0 1440 120" style="width:100%; height:90px">
+      <path data-page-node-id="FvXXJP9q96ia9irZEGp0pS" d="M0,64 C240,110 480,10 720,50 C960,90 1200,20 1440,60 L1440,120 L0,120 Z" fill="#fdf6ec"></path>
+    </svg>
+  </div>
+</header>
+
+<!--pnid:CNhF43UeqfmoYo7EkWQNN3--><!-- ================= 为什么来北港赶海 ================= -->
+<section data-page-node-id="T8oCrs7H1VsN2noDikNqCR" id="why">
+  <div data-page-node-id="o1aICSznzdGrYmAaqdSYGq" class="wrap">
+    <div data-page-node-id="4GBJCDki533iUbxehEFzx8" class="sec-tag reveal"><!--pnid:qL4coHgyMCMyRn5vJeUps0-->WHY BEIGANG</div>
+    <h2 data-page-node-id="kfmBePM8Ls48tNVtwFcKWC" class="reveal"><!--pnid:kyporCXbHaO3yBFQJ0EZ3i-->海口人的赶海圣地，凭什么？</h2>
+    <p data-page-node-id="sjW0WQRGJIGG3qcn8pWtWd" class="sec-desc reveal"><!--pnid:8YSh106sXaaGhtRi4pa9oF-->北港岛东南侧绵延数公里的天然潮间带，是海口海货最丰富的赶海场地——大潮退去，整片金黄滩涂裸露，弯腰就是惊喜。</p>
+    <div data-page-node-id="BrwVGEG4lSfUsHQ8RgZXXO" class="why-grid">
+      <div data-page-node-id="A3MOBIl2GAIdzXs8HyQ9Zd" class="why-card reveal">
+        <div data-page-node-id="zMYNUy6CV2fIKkdByhrici" class="emoji"><!--pnid:bmP2bJB5s6f1Xsnbk25arg-->🌊</div>
+        <h3 data-page-node-id="e0efuFGcNuTgRRH3pYfAgn"><!--pnid:mFjxgUmNUOg2OFhnAf3GnO-->数公里天然滩涂</h3>
+        <p data-page-node-id="3jTCMWUwCj70RCvGG6rQPl"><!--pnid:1kY8xBoJU9Ymjr9t2LdBDw-->退潮后滩涂向外延伸 1–2 公里，一眼望不到边，人均"承包"一大片海。</p>
+      </div>
+      <div data-page-node-id="toz7TUJKZlm6drWMV5BtBG" class="why-card reveal">
+        <div data-page-node-id="9tN3psgEoWHZMbrKXQnWqf" class="emoji"><!--pnid:M8vcQTEBRwAipQOVgsK6EO-->🦐</div>
+        <h3 data-page-node-id="gXLlbOJjYv5IbTrA5jPw8r"><!--pnid:lkFc3d4eFQVOmtHNDANiI9-->海货量大管饱</h3>
+        <p data-page-node-id="e5R7OHWjk7amn5Ey4PLuQG"><!--pnid:LMxO1JWJYUgF7LMuqK2j0P-->蛏子、皮皮虾、花蛤、小螃蟹、野生生蚝随处可寻，新手也能满载而归。</p>
+      </div>
+      <div data-page-node-id="tqJyC9fcHxX4UC4kncANfn" class="why-card reveal">
+        <div data-page-node-id="BbcxQqv0iCrNnGbEL7hnE5" class="emoji"><!--pnid:OignstF52mRLHH7RoSnBTl-->🧒</div>
+        <h3 data-page-node-id="WQkOkE75iOww904onMaDfY"><!--pnid:nM515MRrdR8QfwlJT1hV5d-->亲子游乐场</h3>
+        <p data-page-node-id="a0n1H8ZDXfE5axg2Xkwm4a"><!--pnid:kkyXgKFHwFtD5408vUQRoa-->平缓安全、水浅泥软，退潮后的滩涂就是孩子尖叫连连的天然乐园。</p>
+      </div>
+      <div data-page-node-id="R6rPnbNQR2QX9NgCmaAZSh" class="why-card reveal">
+        <div data-page-node-id="upWwjtVGvjjDLftpdnycSX" class="emoji"><!--pnid:kx8GykzIUdwvuV2tgmODuz-->🏝️</div>
+        <h3 data-page-node-id="Gw1OZLYVR3K3zcecEhE980"><!--pnid:6MABLCQdzln6elweP6r4Jh-->顺手玩一座岛</h3>
+        <p data-page-node-id="lweH0zYoiGLDcMMIQOjX95"><!--pnid:qmRX2EkSE9Nyy3Lk5QZFLR-->赶完海还能逛 400 年历史的渔村、红树林观鸟、看灯塔落日，一站集齐。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--pnid:0ICkIeneOMkWYOsQ1BpGIH--><!-- ================= 赶海四步 ================= -->
+<section data-page-node-id="gqhGSTFWVKYGYekeGIDpiF" id="howto">
+  <div data-page-node-id="ysMFiDUi7Ko2LJo5RkFBma" class="wrap">
+    <div data-page-node-id="EKXY4ld6sDr2vE73bLusWF" class="sec-tag reveal" style="color:#fbbf24"><!--pnid:xDMsMAjVzcFYcFLVC4NboK-->HOW TO PLAY</div>
+    <h2 data-page-node-id="4G90bRKL5dFXE9kX24ktUu" class="reveal"><!--pnid:vt4Reyu728vfuXD5ZwB8ks-->赶海四步走，从零开始</h2>
+    <p data-page-node-id="fmmRJ8idMqq7gMRIXgH9rH" class="sec-desc reveal"><!--pnid:NbsP6MYUFYjL01qtQeVK7o-->大海有自己的作息规律。跟住这四步，第一次赶海也能变成"爆桶选手"。</p>
+    <div data-page-node-id="ivC9E7lDd2RRUa1nZ96IiI" class="steps-vert">
+      <div data-page-node-id="pvtd6NIx18rseU1J2WVbr1" class="step-card reveal">
+        <div data-page-node-id="g1MpNzctBkDeKFD3cStMqs" class="step-num"><!--pnid:NhcXDWE7OK5WYXFTv23wbm-->①</div>
+        <div data-page-node-id="TwSGMjZytp2IRqICjChPDs">
+          <h3 data-page-node-id="tyrfukWgDSsWAJfTVUGVKO"><!--pnid:pv6Ax12Tu3EbinMqFMzQxn-->查潮汐 · 选对时间</h3>
+          <p data-page-node-id="bseJRj3AGccxdOKYcvxQls"><!--pnid:AwPOYfK5umnSCdu3s7QoFM-->出发前用「潮汐表」等小程序查询当日退潮时间，选<b data-page-node-id="eSWpEKpKBL0keFhOGhUido"><!--pnid:fOzcUcsfP3agaqB4dZX4xR-->最低水位前后 2 小时</b><!--pnid:MdnQz1DZh6a0AlYaPo6xm4-->下滩。村委会每隔半月也会发布潮汐表，可跟着村民的脚步走。💡 记住口诀：<b data-page-node-id="DuIznlBf3dJawZNYRQY091"><!--pnid:1Qm23O3uLkxRv4l8LSr7CA-->大潮日、最低潮、午后退</b><!--pnid:DSMxgRvlk5DYw4UozG95gd-->——收获翻倍。</p>
+        </div>
+      </div>
+      <div data-page-node-id="a6W46szcSxbBSWzltnmrqH" class="step-card reveal">
+        <div data-page-node-id="qV8EfDY2yOCXgN6s39NYCi" class="step-num"><!--pnid:VRbF4XJ1fO4ojpJJoYPuwb-->②</div>
+        <div data-page-node-id="btyWVqytBxQViHsxmmT7T0">
+          <h3 data-page-node-id="3nLbzPAfOnyqKKw1RlJR13"><!--pnid:Vta8iSyTX3ZMtNV0ZD8ORk-->备装备 · 零门槛上滩</h3>
+          <p data-page-node-id="iQzgCAI4eZ1aNhKQS0eYIA"><!--pnid:qnKxgnDfpkcm8tXaMVLCfB-->雨靴、手套、铲子、耙子、水桶，一样都不能少。没带？<b data-page-node-id="HD7eMZXMhPVuDWePKCiT4u"><!--pnid:PPuCszFOfyYnwOuAzdG7rg-->村口小摊全套可租</b><!--pnid:ei4HlUVqFgO17pB9cyx6Bw-->，铲子约 ¥10/把、水鞋约 ¥20/双、盐 ¥2/袋，临时起意也能玩。</p>
+        </div>
+      </div>
+      <div data-page-node-id="bj4opHL26n5WyX0ux5oqyZ" class="step-card reveal">
+        <div data-page-node-id="9GMavHjDegxTIQ0b22K4Xr" class="step-num"><!--pnid:VtvRAOMZZG7un0FtbSAwau-->③</div>
+        <div data-page-node-id="MadGfEMjwDaLppTfU17Twt">
+          <h3 data-page-node-id="VLgvzAihkxzKspY3pnjRi6"><!--pnid:kZZe9JaZDu96v7pf7im1oq-->识洞穴 · 见招拆招</h3>
+          <p data-page-node-id="L7NVfhPBj9dJASu7FXVd0c"><!--pnid:4hKzR2z7p2fLGdVPhQ0msT-->滩涂上的洞就是海货的"门牌号"：<b data-page-node-id="AeVzbzU1IznrlFh7TdsA2s"><!--pnid:SzycxvGxM3PIOyKTpPIJYE-->单小孔 ≈ 蛏子</b><!--pnid:JmmoZtOMfP7GurrG63xwfC-->，撒一点盐它就自己钻出来；<b data-page-node-id="xMuww1M5iu2doz8fbd2sQy"><!--pnid:pmUHxewRLeG8WTHkIttC7N-->双孔 ≈ 皮皮虾</b><!--pnid:i2z7A5vVaakbfFGemwc7r4-->，用抽虾器一抽一个准；<b data-page-node-id="dxZjGAv5htwkHPa4ckpLMk"><!--pnid:gMm1nZL8If4r51dpyHVvGM-->浅滩石块下</b><!--pnid:5v0LZ4HYDJ0cwsiNdfPgbX-->藏着小螃蟹和生蚝，轻轻翻开就有惊喜。</p>
+        </div>
+      </div>
+      <div data-page-node-id="cKv470NntBu5SETBK2rVLc" class="step-card reveal">
+        <div data-page-node-id="a4hRUDBNhhNG6gV7lBo0Nx" class="step-num"><!--pnid:HarTD5BIMA9bRMqdSlhDNQ-->④</div>
+        <div data-page-node-id="22ZhPENrJZGCJH0TORAagZ">
+          <h3 data-page-node-id="tzDrsz87h2Au5yRgGmzOWG"><!--pnid:wAClu4nsEGDZcoP8W60Q0M-->收渔获 · 加工上桌</h3>
+          <p data-page-node-id="4mpGtT72jpEsfyFaKCfLfV"><!--pnid:NCEGzgznOhMC5MJMexamLr-->装桶带走，或直接找岛上店家<b data-page-node-id="ityETlenHe3enEQTjm1Awo"><!--pnid:Yfr6mA7xjhnxfHWK9a5ZT9-->代加工</b><!--pnid:xsNZrqeUxVH0iRlWHmrOY3-->——自己挖的蛏子和螃蟹，中午就变成餐桌上的硬菜，这才是赶海的终极浪漫。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--pnid:TgCuzkqoIzC6PeBg6YixIW--><!-- ================= 收获图鉴 ================= -->
+<section data-page-node-id="Hhy1ufS7L38D59rD1ygEvd" id="catch">
+  <div data-page-node-id="1jlH2RxRfv6SEaY3Ia3TLv" class="wrap">
+    <div data-page-node-id="T7IR19uqlVYBVgPdUHry53" class="sec-tag reveal"><!--pnid:j6OEnoBRi93m8RJKsL3lFZ-->FIELD GUIDE</div>
+    <h2 data-page-node-id="Lpjw8KnKXU4jvsZ3WZKjEz" class="reveal"><!--pnid:xL3T0EnAzAcnFX9IROAoSa-->今天，你能挖到什么？</h2>
+    <p data-page-node-id="8fVrhkJbVdPVC5t7ra8FET" class="sec-desc reveal"><!--pnid:x6PPwZUlByqnZAvYKV6Gs7-->北港滩涂常见"战利品"图鉴，对着洞口认，见招拆招。</p>
+    <div data-page-node-id="7JzBt1jlilHLYckXmV4ad8" class="catch-grid">
+      <div data-page-node-id="PsL9tDy0c2Dhob734VhD2b" class="catch-card reveal">
+        <div data-page-node-id="bPxPaC3YoZ5Y6IXbmoYHn7" class="emoji"><!--pnid:TEIeXMUeQc0sXBVUuihRAm-->🐚</div>
+        <h4 data-page-node-id="tKyLV8JGBcotNewLGhtMn8"><!--pnid:niZMXFvMQWjCBxwZeeF4OH-->蛏 子</h4>
+        <p data-page-node-id="DYZcio5CowTsEC71AqgY2f"><!--pnid:HwR5uYVZXiFraDLKYFBBXv-->滩涂上的单个小圆孔，多数是它的呼吸口。</p>
+        <span data-page-node-id="08k22FzCJuKkw1RKS9V72m" class="skill"><!--pnid:HHqRDl9SkNohr5xSh5wot6-->技巧：撒盐引它冒头</span>
+      </div>
+      <div data-page-node-id="9bGJk7gf4KLYIhpww1QTVe" class="catch-card reveal">
+        <div data-page-node-id="a7TMZ5z1K1B5H1sDnVbg4Z" class="emoji"><!--pnid:3QmHOu0zHr2bB5L4JLcjJQ-->🦐</div>
+        <h4 data-page-node-id="Z0hhKTEyRMTc0YGOQ0NCtO"><!--pnid:WJIdMukmP1JTHgOJJadCNa-->皮皮虾</h4>
+        <p data-page-node-id="6aPgx2oO7Ve4wmgIbeqZoo"><!--pnid:Be0h2P4y8NzosB4dIZYeFs-->洞口有两个孔，是它的"前门后门"。</p>
+        <span data-page-node-id="4Wy2uNXQAE3EBPOa3YOYvi" class="skill"><!--pnid:CWU9wAS7YzLKnLzQhIMbn7-->技巧：抽虾器直捣老巢</span>
+      </div>
+      <div data-page-node-id="lIDJVWMM3efHfuYfVUH7UF" class="catch-card reveal">
+        <div data-page-node-id="uAUNz5ZmdVhcQY2ule1zau" class="emoji"><!--pnid:4f3hIRnMzDuSUIxW1B5Ihi-->🦀</div>
+        <h4 data-page-node-id="zzglajwO19GB83HHusB6mj"><!--pnid:xGnCxDzPAz4BaKX5eoHWVK-->小螃蟹</h4>
+        <p data-page-node-id="7u46BDaxDmsjqgw9OhFWZj"><!--pnid:b0ctnXMgyHaR9GmJbRuaeA-->浅滩石块下最常见，横着跑但跑不远。</p>
+        <span data-page-node-id="GWS9JCAGubrWHRVzIbvWL3" class="skill"><!--pnid:nxFCCbE9dCfOEMGX0Wf5UB-->技巧：翻石轻、下手快</span>
+      </div>
+      <div data-page-node-id="CBL6qmYtlCeQ5qekTeH6Mu" class="catch-card reveal">
+        <div data-page-node-id="map80GUPt947jLqlyRQGZD" class="emoji"><!--pnid:3kwSEz3G12W901OVgAaSU1-->🦪</div>
+        <h4 data-page-node-id="ff8jL2fkmQPQJ8XxZWbijD"><!--pnid:npLUN397gp6OX9yDDP1E8m-->野生生蚝</h4>
+        <p data-page-node-id="5sTMH5dKPRFhkRfErP41Gq"><!--pnid:qBlvvyOByi4t3jhdtWUfHi-->附着在礁石与石块上，个头不大鲜味足。</p>
+        <span data-page-node-id="HqIqWRVLBPsTSShQDjPIEf" class="skill"><!--pnid:aDAeDU8b5nnW2o6n3kztKh-->技巧：戴好手套再上手</span>
+      </div>
+      <div data-page-node-id="EHO5UgKwUvKV4ueNe7fici" class="catch-card reveal">
+        <div data-page-node-id="q4A1IV3QALCpvLCQAlManb" class="emoji"><!--pnid:Vr7GOT9mJ35StSopqXbCJo-->🐚</div>
+        <h4 data-page-node-id="RjPK8fI6vuJT8feQ059gkx"><!--pnid:daIpK8zYgJ3HuFNiEmnpFa-->花 蛤</h4>
+        <p data-page-node-id="0MpgMAnVmCTSiLbm2kEf1g"><!--pnid:qHUklchLUkol8VTLS30bTs-->浅沙层里"扫地"就能扫出来，最适合新手。</p>
+        <span data-page-node-id="B9zcopE8UQo9TUYNLFuR0x" class="skill"><!--pnid:fIyHQpSEpPc8oVx1iCelML-->技巧：耙子浅耕即可</span>
+      </div>
+      <div data-page-node-id="HM1mRo23Rz3o8leXuASUEq" class="catch-card reveal">
+        <div data-page-node-id="5ZB5hZct476AqpXuYYnqU3" class="emoji"><!--pnid:GdkUXaN7mvfRyN1BFe4elE-->⭐</div>
+        <h4 data-page-node-id="llj0lc4pqqpTzhApX5IXyp"><!--pnid:pB8f0rdnIHnXIyQEcQGY1q-->海星 & 贝壳</h4>
+        <p data-page-node-id="Gz2eWsdJZSlJ42whgVW9RD"><!--pnid:XfLcpp9vkTP49gMcTQVacQ-->低潮区偶尔现身，拍照好看，看完请放回。</p>
+        <span data-page-node-id="cBjTw1KAF2cKAwtpRIcbU5" class="skill"><!--pnid:FPRAvKpB4I1AbOB7aTCmAO-->技巧：只带走食物和照片</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--pnid:YaQVNrwiAoc4gqc4cYOwVQ--><!-- ================= 装备 ================= -->
+<section data-page-node-id="x1SSCC4pro5u1a6p342yyf" id="gear">
+  <div data-page-node-id="EekmlXa0ForJn73aDnK2bL" class="wrap">
+    <div data-page-node-id="DxWw7mqAOwlqu2HXCvE0gD" class="sec-tag reveal"><!--pnid:1XEuvUiLy6gPUA4qMyPYLK-->GEAR</div>
+    <h2 data-page-node-id="c8s2DYQlMzDqx4ksfcjY75" class="reveal"><!--pnid:wqJstpWFt9zFoD0SyhLg8g-->装备清单：自带 or 租赁？</h2>
+    <div data-page-node-id="NEtbpdyzCJQ6fW4GiosDyo" class="gear-grid">
+      <div data-page-node-id="rqhmR8OAtG3MXqdzt2Gupr" class="gear-box g-a reveal">
+        <h3 data-page-node-id="rIR1uHf1BykY3P6mJYiOlw"><!--pnid:8w3QznDAb4E4Goc69tlX1o-->🎒 自带党 · 出发前打包</h3>
+        <ul data-page-node-id="f5B75tPeRYsac3gifcS4Tx">
+          <li data-page-node-id="6gr7VtmRLyWqgGT2Bz2Lpa"><span data-page-node-id="kRkFm4yDPF3pCChaaKBZ25"><!--pnid:7MlEtx0xmslutnJ4Ve36EA-->🥾 雨靴 / 高筒水鞋</span><span data-page-node-id="mnWskZIlN9gTw6nkn3btUz" class="price"><!--pnid:zBLvJX7dKIJOevIrsyZnEz-->必带！别光脚</span></li>
+          <li data-page-node-id="49eCdmeO3m7IdSsVWLa8VW"><span data-page-node-id="gIZU23xUwSg7GhsNb91iVr"><!--pnid:vymx4FLPWe3reLqVPsAG66-->🧤 防水手套</span><span data-page-node-id="4Do7joaA61IHjgBisGDhlg" class="price"><!--pnid:ovNyQnQOFQ2VLnWwDDF6fS-->防夹防割</span></li>
+          <li data-page-node-id="wu5UeykxkzxBEc0spXhPcu"><span data-page-node-id="rLjVGNXHVXZME4b1OxhQrZ"><!--pnid:4Nv1S6MSf8L7OaCP68RIf2-->🪏 小铲子 + 耙子</span><span data-page-node-id="A8g85skf73Ipk6kdBQrTLF" class="price"><!--pnid:Tch4ZkFCHDiFQAen003ti6-->核心工具</span></li>
+          <li data-page-node-id="WXscLr7ZBzFzzk68Zkmww2"><span data-page-node-id="S0fLlehfRmkWODvY5TMYLk"><!--pnid:a2xQ9Emv0lK05JuN3XCGQv-->🪣 水桶（折叠款更佳）</span><span data-page-node-id="rWtioN65SaZ29xQjhDRw9e" class="price"><!--pnid:PgJoAXKFDcc0mxOnv9EORL-->装收获</span></li>
+          <li data-page-node-id="HsNT5IJ2CNmzG7X8rRQvoq"><span data-page-node-id="jdTojYqDMLTG6kXiVt0eyz"><!--pnid:9wT6oPiLbqeVR9ZKnE5hif-->🧂 食盐一小袋</span><span data-page-node-id="ORwpvXizARbgZVuIu5n2zR" class="price"><!--pnid:qGEZEaDanVYflukDmOIgEr-->引蛏神器</span></li>
+          <li data-page-node-id="NnKdtgFGtLPRo4m8o4Rd34"><span data-page-node-id="EUWzZMFfnM7fuHHBiOdowL"><!--pnid:6eYKhaDeBYTUxTDjmNGJAv-->🧴 防晒 + 早晚外套</span><span data-page-node-id="h2aIvxKUR81laPuqXI5mQl" class="price"><!--pnid:1aRXN2RFR4VugPxAzvwlxL-->防晒防风</span></li>
+        </ul>
+      </div>
+      <div data-page-node-id="h7rgaGJraz2cCZHTXzkA5Q" class="gear-box g-b reveal">
+        <h3 data-page-node-id="xyYoe0i6rhNn84OU8TU9E4"><!--pnid:WUXrt4nEZfc3AvwQRYu9Wd-->🛒 租赁党 · 村口小摊现采现玩</h3>
+        <ul data-page-node-id="SQOU4Te1KLqKcrjU70rHAT">
+          <li data-page-node-id="V7lRnROCWItaJgO7VaLwqL"><span data-page-node-id="wRUEluIRtTwECPLZSQwk7V"><!--pnid:jJrNqgT4R9t54svOAbTYlj-->🪏 小铲子</span><span data-page-node-id="464cVQLUXdq8fQnqhzzeSU" class="price"><!--pnid:MY4NPXEwjUnLjEo57LNtAc-->约 ¥10/把</span></li>
+          <li data-page-node-id="MysB19JKp7hso46MAAl4V3"><span data-page-node-id="supw1cXYPEqXO5wSLAM35m"><!--pnid:bdHx87DMaOpj3BjZ7yBTg2-->🧂 食盐</span><span data-page-node-id="yTqVk2nhSSRJ3lJdaXM7eF" class="price"><!--pnid:DjVqYi48xKRLLBF0w4sqra-->约 ¥2/袋</span></li>
+          <li data-page-node-id="m50jWL81d3yqiJ5GRCgHdg"><span data-page-node-id="6KkUlXs7mDW0W81jsKrYil"><!--pnid:JNScBjIaWbdwkYKodzTRBC-->🥾 水鞋</span><span data-page-node-id="osE92TfXB8BDg76jtVmO2T" class="price"><!--pnid:GWnWqC22UAo8ub4UQPl5bx-->约 ¥20/双</span></li>
+          <li data-page-node-id="bu50mUrtgp2ARLCRf7qD0a"><span data-page-node-id="FD9cy7bLya3ijs6UUf8QjZ"><!--pnid:AGbYJBBlaeY5dfOnhFLt4F-->🪣 耙子 / 手套 / 水桶</span><span data-page-node-id="jV3MWDkbpv7uE9PSufSMBu" class="price"><!--pnid:70RRw76rT5A4EG0NKHCHVZ-->全套可租</span></li>
+          <li data-page-node-id="Dqa7ggI1rtpCPE21uHYYYt"><span data-page-node-id="STtbpegGdnxOjwhIz9oznt"><!--pnid:ZSCQjYJoZtQSuJIWnld6U2-->👨‍🏫 付费跟教练赶海体验</span><span data-page-node-id="zWzdu7svfzEb6aoA4tX8g4" class="price"><!--pnid:IYEv9qiH6oXXy66V8Tny0n-->约 ¥268 起</span></li>
+          <li data-page-node-id="7VKeC1aUCwCUbSMTqFqVrt"><span data-page-node-id="rniXQX6eDSDgvU2NHNcrot"><!--pnid:4Zc0O6xKaPfosAaAnXX5hh-->🎣 出海海钓体验（进阶）</span><span data-page-node-id="JcEkwExjhneN4Ufq4MqHJV" class="price"><!--pnid:4bZICNAyKIxIXknBDB0jrb-->约 ¥168 起</span></li>
+        </ul>
+      </div>
+    </div>
+    <div data-page-node-id="KmfIPIxUtjPqafVgO6UU6E" class="gear-note reveal"><!--pnid:467Ne5qECIMMnsBqvcz4eg-->💡 结论：轻度玩家直接空手来，村口租全套即可；带娃家庭或"爆桶"目标选手，建议自备雨靴和手套，体验更佳。</div>
+  </div>
+</section>
+
+<!--pnid:zRgPZOzgKE385mczVqG2Zt--><!-- ================= 安全与生态 ================= -->
+<section data-page-node-id="ldClEJQJ4UYFya86c4E3Vm" id="safety">
+  <div data-page-node-id="P2xAG19DxVLvOdR6FjqWY7" class="wrap">
+    <div data-page-node-id="c1Fxq5Amni1qat402UqOdj" class="sec-tag reveal"><!--pnid:dURv5qmlGXPxFBwBksOCYq-->SAFETY & ECO</div>
+    <h2 data-page-node-id="xJXjfNkZjHDDmQ2SKlYDku" class="reveal"><!--pnid:3gpaORld3BsngieA9Entd5-->玩得尽兴，更要玩得安全</h2>
+    <div data-page-node-id="eqpaCv74imHlto1mXHTIAH" class="safe-grid">
+      <div data-page-node-id="tVhqRLnUTACBsFkIGwNl2w" class="safe warn reveal"><b data-page-node-id="dESryto6jTUw4PWtGpxa6L"><!--pnid:fTpram0tnF1drDmeuiSjjU-->⚠️ 潮水就是闹钟</b><!--pnid:vxaAAPWkQmm3UXJrHRcxdg-->只按潮汐表安排下滩时间，涨潮前务必撤离滩涂，绝不在涨潮时滞留远处滩涂。</div>
+      <div data-page-node-id="U45O5ZGeVnbMbEDc15atza" class="safe warn reveal"><b data-page-node-id="decszNpaAydSER9T0rr9vj"><!--pnid:vMDr8g4JZ5wAcz0RPC37fi-->⚠️ 滩涂不是光脚区</b><!--pnid:Mo7ZrzfW8nTaRYdz6wfJs3-->贝壳碎片多，务必穿雨靴或厚底鞋；被蟹钳夹到、被蚝壳划伤要及时处理。</div>
+      <div data-page-node-id="q9502uriqxFANudADnxUvz" class="safe reveal"><b data-page-node-id="dhgVTAazZEXeJ5rivWSgSG"><!--pnid:M4nwK3en8mUoq548MWAMGP-->👨‍👩‍👧 带娃盯紧</b><!--pnid:yJxPmY8kKvMZsjURIWz6oT-->水浅但泥软，孩子下水请全程近距离陪同，远离深水沟和渔船航道。</div>
+      <div data-page-node-id="po75QKamOJXOJq5dfLUsbs" class="safe reveal"><b data-page-node-id="D9x0ALYtTnMaIGBULuZz2y"><!--pnid:NZRrmLwLMMeHr1hUkMdNhB-->🧴 物理防晒优先</b><!--pnid:EWF8QpgyZ37kDYRNfmOcgN-->海面反光强，帽子、冰袖、防晒霜全副武装，早班出滩记得带件外套。</div>
+    </div>
+    <div data-page-node-id="nmJvYYuyKccyecP2AJI1t5" class="eco reveal"><!--pnid:k9ZjGAzRNK5o9eFQjSvkxX-->
+      🌱 <b data-page-node-id="zbwYWJKIvSxSaT7zF6UC0F"><!--pnid:l1Z2MPpTpsKkKe9shtD8OY-->赶海生态公约</b><!--pnid:EGem0AQ4RI741voljrlXBA-->：部分滩涂位于东寨港红树林生态红线内——翻过的石头请归位，不挖海草、不放生外来物种、不乱丢垃圾；小鱼小蟹和海星看完请放回，把这片海留给下一批赶海的人。
+    </div>
+  </div>
+</section>
+
+<!--pnid:wPX2w6myk6GTmXHTdKODxi--><!-- ================= 赶海行程 ================= -->
+<section data-page-node-id="KXoxAuavWocPa9WI4ejJ83" id="plan">
+  <div data-page-node-id="0iUWc3FFDeYigXt7XimVtJ" class="wrap">
+    <div data-page-node-id="ql3xHVQQRtA3f7jfJZUSoa" class="sec-tag reveal" style="color:#fbbf24"><!--pnid:8BSFzTOoO2l5Pj1rvhqWFf-->PLAN</div>
+    <h2 data-page-node-id="xkIod09QSt3sgnChXwPmIP" class="reveal"><!--pnid:wPd4kGfMJhOKkpMAGkLvC7-->照着走就行：两条赶海行程</h2>
+    <div data-page-node-id="P3PQYQe5WF4UEDpgz9oz9G" class="plan-grid">
+      <div data-page-node-id="VobZUjodS3x4H6iZvzYZl7" class="plan-card reveal">
+        <h3 data-page-node-id="5w9PrKkGtxolTyTXMbKWmB"><!--pnid:BtDOVh6KqSXo5CtjWibFmn-->🌅 半日爆桶线</h3>
+        <div data-page-node-id="Q7VkzieRjLz1gPUJGY4k0f" class="sub"><!--pnid:lic0NLz2jjpCK6rECC2eHd-->适合：周末轻出行 · 学生党 · 时间紧张</div>
+        <ol data-page-node-id="AqCBaKtNzieVCLQywzVdeO">
+          <li data-page-node-id="ZlDX2yv31xcNU7x4n69pxg"><b data-page-node-id="dYYuxjMnEwxZPOJ91JpJmM"><!--pnid:HIUP0l89muxKf4Mm62AauG-->13:00</b><!--pnid:Vfxs6S6oJ86So1bizDEYS8--> 海口市区出发，自驾约 40 分钟上岛</li>
+          <li data-page-node-id="CUUe6b4fGcQdqEzHzf3CYW"><b data-page-node-id="py6Ch0CLT1D1cltAmZFW4U"><!--pnid:4gNaCxqcuIcvVP8UrPkkAG-->14:00</b><!--pnid:CWijw0pdd2JztAeTELMX1j--> 按退潮时间下东南滩涂，赶海 2 小时爆桶</li>
+          <li data-page-node-id="B8bQYsxWpUyjLRYePtkVsa"><b data-page-node-id="n56n7vpdMkUxE3xflnQ9Md"><!--pnid:aZqzwk7rcJoHfY9DxBU7TP-->16:30</b><!--pnid:UbKzWBsqGGO0Vr9LAgxVzy--> 北港集市觅食：糟粕醋粉 + 海鲜代加工</li>
+          <li data-page-node-id="DrOgptDzMST8MKyDQXxeIE"><b data-page-node-id="AdKITdQ5D4a9qfHWPzyGfg"><!--pnid:Bbxl35MDSfsChhp1Twe86W-->17:30</b><!--pnid:M3x0mBEfcOL8ExzGug3lxJ--> 朝阳码头灯塔看落日，返程</li>
+        </ol>
+      </div>
+      <div data-page-node-id="msNCXoboSsA13s2TvsM7Dl" class="plan-card reveal">
+        <h3 data-page-node-id="hd5jO3thbLT0H7pz61xROj"><!--pnid:8G58iFALj6aKM9c95Uytnl-->🏝️ 全日深度线</h3>
+        <div data-page-node-id="kFuvoK13wp4kbLmyNtnY78" class="sub"><!--pnid:UivRsKl3raVx3aipsosdXY-->适合：亲子家庭 · 情侣 · 外地游客</div>
+        <ol data-page-node-id="hv0zvmanse07ZyrNrVfQ6a">
+          <li data-page-node-id="ll9cr3B1f9nXEwfGxuGfjq"><b data-page-node-id="i0FmOmdDU3ppVk6ZNdidML"><!--pnid:tMaxwXiIa0LjGe0AMb9ZyB-->08:00</b><!--pnid:Gig7E5KHlHjwdX7Fmfr3iB--> 红树林观鸟栈道，看白鹭齐飞</li>
+          <li data-page-node-id="tCKHeSBw1kZfiAgNpppO5j"><b data-page-node-id="jz4LYBTrEK8AiKo6PpqNta"><!--pnid:PIYoR3utSYQv2Zq8zubc8a-->10:00</b><!--pnid:EI7oApc5Y7xnFehUtcFkG7--> 村史馆 + 渔文化室编渔网、做薏粑</li>
+          <li data-page-node-id="s2NhSGZxIlSHj3GRPfCLu3"><b data-page-node-id="sdQ2N1m7qEt2ZMFftWfOXJ"><!--pnid:BQ5jcP2rH7rFfT9KaNZlas-->14:00</b><!--pnid:IOAPFDokpEKGT4qjnpf9wi--> 退潮下滩赶海，蛏子皮皮虾开挖</li>
+          <li data-page-node-id="jG8m1Z3M0nBnzliILUuuf6"><b data-page-node-id="TLrMK1r1MVCFDX7mLkpzUa"><!--pnid:MxBCrShEaTH9tMsc4V1r2e-->17:00</b><!--pnid:dkiAC6cjyexCwoMNpM5ZAn--> 渔获代加工，渔家海鲜大餐</li>
+          <li data-page-node-id="CCpTpWNwQquKJHQyXvCvyU"><b data-page-node-id="gBds5eU3cVY3zzpwawUqcu"><!--pnid:ZTXzTPl1uR4n1rxiVld0do-->19:00</b><!--pnid:pAOi5u8mnfpPWffC1d3B2W--> 留灯书店吹海风，看粉色落日收尾（或住岛上民宿）</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--pnid:oT42norUyrFENXzDgZ5ZCy--><!-- ================= 实用信息 ================= -->
+<section data-page-node-id="zF4b5ogJtobQeyh1ePcaEo" id="info">
+  <div data-page-node-id="YU1TTciyHyEivZAcXmyaou" class="wrap">
+    <div data-page-node-id="77hy2xMIBBWhSP5xtrFXGN" class="sec-tag reveal"><!--pnid:V9GsydM3ehpO4b9f2k8Nm7-->INFO</div>
+    <h2 data-page-node-id="DnQV2n6gwM8pb7YdsL1UGa" class="reveal"><!--pnid:pXb0A2DIToB1YseFm08xon-->出发前，看这里就够了</h2>
+    <div data-page-node-id="6cnBdkk6WxKDMggEwkSm3c" class="info-grid">
+      <div data-page-node-id="oo7zhCLaZZhOoyv26iQDK5" class="info-card reveal"><b data-page-node-id="wiKcb8ETFZxHgJk2QvqvPS"><!--pnid:6LNjxChX5lWH1S5YqNsREd-->🚗 怎么去</b><p data-page-node-id="YyG9vyF6GIJfBSKrVweiNP"><!--pnid:2Su9NQehgAxNI83N52QCte-->海口市区自驾经<b data-page-node-id="eqvsWbMi9TF9aYP0TvzUg4"><!--pnid:9FfHavefPKJ4O6jdjnoOoG-->海文大桥北港岛匝道</b><!--pnid:zHpWlUj0s6tvUwZWnrMcxU-->直达，约 40 分钟；公交 <b data-page-node-id="a9both9Wb0oxf6GifQpWL8"><!--pnid:zaMsymQQrEMrqnEUgpP1BX-->206 路</b><!--pnid:XI53KWYmgZ4NxlfgAzXG17-->直达岛上（7:00–19:00，约每时一班）；停车免费。</p></div>
+      <div data-page-node-id="Q7L3LXeQSdKZ3Ts05glP3Y" class="info-card reveal"><b data-page-node-id="F2Gu1xc44rauQqhQHZp4gf"><!--pnid:uTU97ihjQYSpW2UT6HNASg-->🎫 花多少钱</b><p data-page-node-id="5ZU3IctbG6iebhs0dzhL49"><!--pnid:pLB1x3hj2RyaV2m4VDMiyE-->上岛赶海<b data-page-node-id="gcXIgZym9sdFi40geqaEpX"><!--pnid:qmxUNO02UlVG08zGLP5Ict-->全免费</b><!--pnid:rb70JgPTD4s5k5UHI3weqt-->；自租装备人均 ¥30 内可搞定；付费教练赶海约 ¥268 起、出海海钓约 ¥168 起。</p></div>
+      <div data-page-node-id="ixr0JqeBmU7N7AMiCuVEwh" class="info-card reveal"><b data-page-node-id="SVaL0WuPNOMAHCtbZn3kpR"><!--pnid:R5wpicdGOfRI1fvJDsyT3a-->📅 最佳时间</b><p data-page-node-id="8mHjdA1FIJ1Ieefvhg1lAJ"><!--pnid:Vmb7dhl9QWh3yeK2CA4k4E-->四季皆宜：春夏海货最丰盛；秋冬海面通透、落日最美。优先选<b data-page-node-id="WvALs8Nt7wdnGFyo5ZaW1e"><!--pnid:kauIRCCirGCFg2YGeIN1zD-->农历初一、十五前后的大潮日</b><!--pnid:RsOrAUkAlj5NqZPbwp2asR-->。</p></div>
+      <div data-page-node-id="BMTHX9NXlR0pqjxkIc5x3l" class="info-card reveal"><b data-page-node-id="QMXHzB3vjI3y1emMivtT2O"><!--pnid:ilGyfsOJ9cLVLOkUaYif1o-->🍜 赶完吃什么</b><p data-page-node-id="88Vcsqelngfjs4Q3Q18h39"><!--pnid:BCvjXl8a7uLwwJi8m5hNS9-->北港集市糟粕醋粉、糍粑、椰子水；渔获可代加工；本地招牌还有军曹鱼、剑曹鱼。</p></div>
+    </div>
+
+    <div data-page-node-id="t067AQ0YFRRqsdPJV4362Y" class="story">
+      <div data-page-node-id="IkC7jCSzfKja2x60iwECnd" class="story-card reveal">
+        <h4 data-page-node-id="V1lBT6zqOyK26Zkpe9Z24r"><!--pnid:bDm1abJ4CgdlizTLxMnxrS-->📜 为什么这里有滩涂？</h4>
+        <p data-page-node-id="055zUitQQEL1UB0WLxUEMt"><!--pnid:ZI8uFpFShoVxKGa6B30KZP-->1605 年琼北大地震，72 个村庄一夜沉海，北港岛却幸存成孤岛。地震重塑了海岸，也留下了这片广阔的潮间带——400 年后，它成了海口最好的赶海场。</p>
+      </div>
+      <div data-page-node-id="z9sS41dT3Pvqu2Skoi51Lf" class="story-card reveal">
+        <h4 data-page-node-id="ns85uRiinef277mGvxqWNg"><!--pnid:0YTRwYpbfYTORGj1Ot2rU7-->🐳 赶海路上的"鲸北北"</h4>
+        <p data-page-node-id="FWDi2f9uZS3O3LSlDmH0F2"><!--pnid:BBe6N20EyB8ZQ4TpYjU1df-->相传少年"北北"与一头白鲸结为挚友，渔民遇险时白鲸便现身引航。如今村口的鲸北北雕塑迎接着每位赶海人，也提醒我们：对大海，永远保持敬畏。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer data-page-node-id="WvHuIjQ4WwDdrZugAx7YAR">
+  <div data-page-node-id="AgFv4fZn9IyNyfYyc4Ua6j" class="flogo"><!--pnid:ycjZm4iDjkXxFYshrtVyxg-->北港岛<span data-page-node-id="y4TECOT9SnyyKtK1dnmzop"><!--pnid:4YgsudTIb34CPUsPn5Adun-->·</span><!--pnid:rtwsjYXgTfY06U8MkmhVoe-->滩涂赶海</div>
+  <p data-page-node-id="bwXdecN7AuRsMcKbw554hZ"><!--pnid:f4v3UtCUxv15dLUFHcxfQ2-->潮水退去，大海把宝藏留在了滩涂上。</p>
+  <p data-page-node-id="2rGqevD9UNDVXTqSZLCuLA" style="margin-top:10px; font-size:12px; opacity:.7"><!--pnid:4DCG8iKFNXkydywSoHM4ia-->海南省海口市美兰区演丰镇北港村 · 全域免门票 · 全年可赶海</p>
+</footer>
+
+<script data-page-node-id="EK3xgEJSd9zm8eNcb89T5p" data-pnid-children="OpsSjNZUxQQj9GIifnIIMI">
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

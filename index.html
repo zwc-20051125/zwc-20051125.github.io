@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>曾文超 · 城乡规划作品集</title>
+<meta name="description" content="城乡规划专业作品集 — 场地研究、空间设计与数字呈现。">
+<meta property="og:title" content="曾文超 · 城乡规划作品集">
+<meta property="og:description" content="场地研究 / 空间设计 / 数字呈现">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --bg:#0a0f14; --bg-soft:#0d141c; --bg-card:#111a24;
+  --line:rgba(140,180,210,.14); --line-strong:rgba(140,180,210,.28);
+  --ink:#e4edf5; --ink-dim:#9db0c2; --ink-faint:#6b8096;
+  --ice:#6fd3ff; --ice-deep:#2f9ad1; --amber:#e8b25a;
+  --serif:"Source Han Serif SC","Noto Serif SC","Songti SC","STSong","SimSun",Georgia,serif;
+  --sans:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Source Han Sans SC","Noto Sans SC",system-ui,sans-serif;
+  --mono:ui-monospace,Consolas,"Courier New",monospace;
+  --radius:10px; --maxw:960px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg); color:var(--ink); font-family:var(--sans);
+  line-height:1.65; -webkit-font-smoothing:antialiased;
+  min-height:100vh; position:relative; overflow-x:hidden;
+}
+/* 极淡的经纬网格，暗示"场地" */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+  background-image:
+    linear-gradient(to right,var(--line) 1px,transparent 1px),
+    linear-gradient(to bottom,var(--line) 1px,transparent 1px);
+  background-size:96px 96px;
+  opacity:.28;
+  mask-image:radial-gradient(ellipse 90% 65% at 50% 0%,#000 0%,transparent 78%);
+  -webkit-mask-image:radial-gradient(ellipse 90% 65% at 50% 0%,#000 0%,transparent 78%);
+}
+body::after{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+  background:radial-gradient(700px 420px at 78% -8%,rgba(111,211,255,.10),transparent 65%),
+             radial-gradient(560px 380px at 6% 102%,rgba(232,178,90,.07),transparent 68%);
+}
+.wrap{position:relative; z-index:1; max-width:var(--maxw); margin:0 auto; padding:clamp(32px,6vw,72px) clamp(20px,5vw,40px) 64px}
+
+/* ── 刊头 ── */
+.masthead{border-bottom:1px solid var(--line-strong); padding-bottom:clamp(24px,4vw,36px); margin-bottom:clamp(32px,5vw,52px)}
+.topline{display:flex; justify-content:space-between; align-items:center; gap:16px; font-family:var(--mono); font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-faint); margin-bottom:clamp(18px,3vw,28px)}
+.topline .dot{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--ice);margin-right:8px;vertical-align:middle;box-shadow:0 0 10px var(--ice)}
+h1{font-family:var(--serif); font-weight:600; font-size:clamp(38px,8vw,72px); line-height:1.05; letter-spacing:.02em}
+h1 .en{display:block; font-family:var(--mono); font-size:clamp(10px,1.6vw,11.5px); letter-spacing:.38em; color:var(--ice-deep); text-transform:uppercase; margin-top:clamp(16px,2.4vw,24px); line-height:1.7; font-weight:400}
+.lede{margin-top:clamp(22px,3.4vw,30px); font-family:var(--serif); font-size:clamp(15px,2.2vw,18px); color:var(--ink-dim); max-width:46ch; letter-spacing:.02em; text-wrap:pretty}
+.lede em{font-style:normal; color:var(--amber)}
+
+/* ── 分组 ── */
+.group{margin-bottom:clamp(34px,5vw,48px)}
+.group-head{display:flex; align-items:baseline; gap:14px; margin-bottom:14px}
+.group-head h2{font-family:var(--mono); font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--ice); font-weight:500}
+.group-head .rule{flex:1; height:1px; background:var(--line)}
+.group-head .count{font-family:var(--mono); font-size:11px; color:var(--ink-faint)}
+
+/* ── 列表行 ── */
+.item{
+  display:grid; grid-template-columns:44px 1fr auto; gap:clamp(14px,3vw,24px);
+  align-items:start; padding:clamp(16px,2.6vw,22px) clamp(14px,2.4vw,20px);
+  border:1px solid transparent; border-top-color:var(--line);
+  text-decoration:none; color:inherit; border-radius:var(--radius);
+  transition:background .45s var(--ease),border-color .45s var(--ease),transform .45s var(--ease);
+  position:relative;
+}
+.item:last-of-type{border-bottom-color:var(--line)}
+.item:hover,.item:focus-visible{
+  background:var(--bg-card); border-color:var(--line-strong);
+  transform:translateX(4px); outline:none;
+}
+.item:hover .idx{color:var(--ice)}
+.item:hover .title{color:#fff}
+.item:hover .arrow{transform:translate(3px,-3px); color:var(--ice); border-color:var(--ice)}
+.idx{font-family:var(--mono); font-size:11px; color:var(--ink-faint); padding-top:7px; letter-spacing:.08em; transition:color .4s var(--ease)}
+.body{min-width:0}
+.title{display:block; font-family:var(--serif); font-size:clamp(18px,2.8vw,23px); font-weight:600; line-height:1.35; letter-spacing:.01em; transition:color .4s var(--ease)}
+.desc{display:block; margin-top:8px; font-size:13.5px; color:var(--ink-dim); line-height:1.7; max-width:38em; text-wrap:pretty}
+.tags{display:flex; flex-wrap:wrap; gap:8px; margin-top:11px}
+.tag{font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); border:1px solid var(--line); border-radius:999px; padding:3px 9px; white-space:nowrap}
+.tag.ext{color:var(--amber); border-color:rgba(232,178,90,.3)}
+.tag.live{color:var(--ice); border-color:rgba(111,211,255,.28)}
+.arrow{
+  width:30px;height:30px;border:1px solid var(--line);border-radius:50%;
+  display:grid;place-items:center;color:var(--ink-faint);margin-top:2px;
+  transition:transform .45s var(--ease),color .45s var(--ease),border-color .45s var(--ease);
+  flex:none;
+}
+.arrow svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* ── 页脚 ── */
+footer{margin-top:clamp(40px,6vw,64px); padding-top:26px; border-top:1px solid var(--line-strong); display:flex; flex-wrap:wrap; gap:14px 26px; justify-content:space-between; align-items:baseline}
+footer p{font-family:var(--mono); font-size:11px; letter-spacing:.1em; color:var(--ink-faint); text-transform:uppercase}
+footer .note{font-family:var(--serif); font-size:12.5px; letter-spacing:0; text-transform:none; color:var(--ink-faint); max-width:52ch; line-height:1.7}
+
+@media (max-width:600px){
+  .item{grid-template-columns:32px 1fr; gap:12px; padding:16px 10px}
+  .arrow{display:none}
+  .idx{padding-top:5px}
+  footer{flex-direction:column; gap:10px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="topline">
+      <span><i class="dot"></i>中国 · 海南 海口</span>
+      <span>Portfolio Index / 2026</span>
+    </div>
+    <h1>曾文超
+      <span class="en">Urban &amp; Rural Planning</span>
+    </h1>
+    <p class="lede">城乡规划专业。关注乡村振兴、滨海聚落与农文旅规划 —— <em>先摸场地，再谈方案</em>。</p>
+  </header>
+
+  <section class="group" aria-labelledby="g1">
+    <div class="group-head"><h2 id="g1">主作品</h2><span class="rule"></span><span class="count">02</span></div>
+
+    <a class="item" href="sites/portfolio/" target="_blank" rel="noopener">
+      <span class="idx">01</span>
+      <span class="body">
+        <span class="title">城乡规划作品集</span>
+        <span class="desc">关于 / 简历 / 作品 / AI 实验 / 联系方式。五个板块的完整在线版本，含课程设计与场地研究图纸。</span>
+        <span class="tags"><span class="tag live">站内</span><span class="tag">Online Portfolio</span><span class="tag">2026</span></span>
+      </span>
+      <span class="arrow"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+    </a>
+
+    <a class="item" href="sites/portfolio-video/" target="_blank" rel="noopener">
+      <span class="idx">02</span>
+      <span class="body">
+        <span class="title">作品集 · 介绍视频</span>
+        <span class="desc">一段旁白 + 图文推进的自我介绍，末尾接回在线作品集。适合面试与评审场合快速建立印象。</span>
+        <span class="tags"><span class="tag live">站内</span><span class="tag">Video</span><span class="tag">含 MP4</span></span>
+      </span>
+      <span class="arrow"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+    </a>
+  </section>
+
+  <section class="group" aria-labelledby="g2">
+    <div class="group-head"><h2 id="g2">场地研究</h2><span class="rule"></span><span class="count">02</span></div>
+
+    <a class="item" href="sites/beigang-foraging/" target="_blank" rel="noopener">
+      <span class="idx">03</span>
+      <span class="body">
+        <span class="title">北港岛 · 滩涂赶海</span>
+        <span class="desc">海口美兰区北港岛的乡村旅游展示页。以滩涂赶海为核心体验，覆盖餐饮、交通、活动、路线、岛史人文五个板块。1605 年琼州大地震后的幸存沙洲，距市区约 18km。</span>
+        <span class="tags"><span class="tag live">站内</span><span class="tag">乡村旅游</span><span class="tag">Beigang Island</span></span>
+      </span>
+      <span class="arrow"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+    </a>
+
+    <a class="item" href="sites/gaoshan-sandbox/" target="_blank" rel="noopener">
+      <span class="idx">04</span>
+      <span class="body">
+        <span class="title">高山村 · 实景三维沙盘</span>
+        <span class="desc">海口桂林洋。卫星影像叠加公开 DEM 完成地形重建，提取建筑体块后实时渲染 —— 把九牧湖、西望田洋与村落肌理放进可旋转的沙盘里。</span>
+        <span class="tags"><span class="tag live">站内</span><span class="tag">Three.js</span><span class="tag">地形重建</span></span>
+      </span>
+      <span class="arrow"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+    </a>
+  </section>
+
+  <section class="group" aria-labelledby="g3">
+    <div class="group-head"><h2 id="g3">三维与过程</h2><span class="rule"></span><span class="count">03</span></div>
+
+    <a class="item" href="https://3d.hunyuan.tencent.com/share?shareId=66de1ef4-ea3d-4381-927b-f9485f8a6acb&amp;shareType=scene&amp;version=v2" target="_blank" rel="noopener">
+      <span class="idx">05</span>
+      <span class="body">
+        <span class="title">高山村三维场景</span>
+        <span class="desc">在腾讯混元 3D 上生成的村落场景，可在线旋转查看体量关系与空间序列。</span>
+        <span class="tags"><span class="tag ext">外链 · 腾讯混元 3D</span></span>
+      </span>
+      <span class="arrow"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+    </a>
+
+    <a class="item" href="https://3d.explorerglobal.cn/model/1x86vpel" target="_blank" rel="noopener">
+      <span class="idx">06</span>
+      <span class="body">
+        <span class="title">三维模型 · Explorer Global</span>
+        <span class="desc">模型资产的在线预览，用于推敲细部与材质。</span>
+        <span class="tags"><span class="tag ext">外链 · Explorer</span></span>
+      </span>
+      <span class="arrow"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+    </a>
+
+    <a class="item" href="https://workbuddy.link/p/zq7ZZ3Kx2Bp6Ali5EUAljn" target="_blank" rel="noopener">
+      <span class="idx">07</span>
+      <span class="body">
+        <span class="title">用 WorkBuddy 搭建个人作品集网站</span>
+        <span class="desc">过程记录：从版式结构到视觉规范，怎么把散落的图纸组织成一个能自己开口说话的站点。</span>
+        <span class="tags"><span class="tag ext">外链 · 原分享页</span><span class="tag">方法论</span></span>
+      </span>
+      <span class="arrow"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+    </a>
+  </section>
+
+  <footer>
+    <p>曾文超 · 城乡规划 · 中国 海南 海口</p>
+    <p class="note">03—04 与 01—02 同为本仓库托管的静态站点；05—07 寄存于原平台，点击后离开本站。</p>
+  </footer>
+
+</div>
+</body>
+</html>
